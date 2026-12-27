@@ -68,6 +68,7 @@
       <enclosure url="https://github.com/quic-binliang/my-audio-feed/releases/download/audio-2026-12-26/20261226-404k-BxW1WTxCNaA.mp3" length="6694192" type="audio/mpeg"/>
       <itunes:duration>00:08:02</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://quic-binliang.github.io/my-audio-feed/transcripts/20261226-404k-BxW1WTxCNaA.vtt" type="text/vtt" language="zh"/>
     </item>
     <item>
       <title>404K｜1225-美国经济展望：下行面：如果AI资本开支降温会怎样？</title>
