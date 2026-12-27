@@ -1,0 +1,4258 @@
+WEBVTT
+
+00:00:00.159 --> 00:00:02.119
+Let's talk about that attack that
+
+00:00:02.119 --> 00:00:02.880
+occurred.
+
+00:00:02.880 --> 00:00:05.480
+>> Our head of security was famously in
+
+00:00:05.480 --> 00:00:06.360
+Ibiza
+
+00:00:06.360 --> 00:00:06.920
+>> Oh, uh-oh.
+
+00:00:06.920 --> 00:00:08.720
+>> partying when it [music] happened. The
+
+00:00:08.720 --> 00:00:11.239
+number of actions that was taken, I
+
+00:00:11.239 --> 00:00:13.920
+think it was 17,000 different [music]
+
+00:00:13.920 --> 00:00:15.800
+actions in just a few days.
+
+00:00:15.800 --> 00:00:18.079
+>> Who calls you? Is it Sam Altman, CEO to
+
+00:00:18.079 --> 00:00:18.680
+CEO?
+
+00:00:18.680 --> 00:00:19.600
+>> Yeah, it was Sam.
+
+00:00:19.600 --> 00:00:21.159
+>> How does that call [music] go down? You
+
+00:00:21.159 --> 00:00:22.959
+sell the company, congratulations, and
+
+00:00:22.959 --> 00:00:24.479
+then you wake up and you see some
+
+00:00:24.479 --> 00:00:26.719
+headline, Jensen is involved with a
+
+00:00:26.719 --> 00:00:27.520
+Chinese spy.
+
+00:00:27.520 --> 00:00:29.959
+>> I know a lot of people got introduced to
+
+00:00:29.959 --> 00:00:32.319
+Nvidia during [music] this tough time,
+
+00:00:32.319 --> 00:00:34.159
+and I think it gave them the wrong
+
+00:00:34.159 --> 00:00:36.639
+impression of the company. Without open
+
+00:00:36.639 --> 00:00:39.279
+source, they almost have infinite
+
+00:00:39.279 --> 00:00:40.880
+pricing power.
+
+00:00:40.880 --> 00:00:42.479
+>> I'm going all in.
+
+00:00:42.479 --> 00:00:44.159
+>> If you were building a global financial
+
+00:00:44.159 --> 00:00:46.000
+system from first principles today, you
+
+00:00:46.000 --> 00:00:48.119
+wouldn't build it on 50-year-old legacy
+
+00:00:48.119 --> 00:00:50.200
+rails. You'd build Airwallex, one
+
+00:00:50.200 --> 00:00:52.319
+AI-native platform for global accounts,
+
+00:00:52.319 --> 00:00:54.360
+cards, and payments. It's designed to
+
+00:00:54.360 --> 00:00:56.279
+make the entire world feel like a local
+
+00:00:56.279 --> 00:00:58.520
+market. Others are bolting AI onto
+
+00:00:58.520 --> 00:01:00.680
+broken infrastructure, but Airwallex was
+
+00:01:00.680 --> 00:01:02.599
+built for the intelligent era from day
+
+00:01:02.599 --> 00:01:04.480
+one. Stop paying the legacy tax and
+
+00:01:04.480 --> 00:01:05.680
+start building the future at
+
+00:01:05.680 --> 00:01:07.760
+airwallex.com/allin.
+
+00:01:07.760 --> 00:01:09.519
+Airwallex, built for the future.
+
+00:01:09.519 --> 00:01:10.800
+>> All in.
+
+00:01:10.800 --> 00:01:12.080
+>> All right, everybody, welcome to the
+
+00:01:12.080 --> 00:01:14.160
+All-In interview. It's the middle of
+
+00:01:14.160 --> 00:01:17.519
+winter in the year 2026 and we sit at a
+
+00:01:17.519 --> 00:01:20.839
+crossroads. Right now, there is a battle
+
+00:01:20.839 --> 00:01:23.919
+going on between closed source large
+
+00:01:23.919 --> 00:01:26.339
+language models and open source models.
+
+00:01:26.339 --> 00:01:28.620
+And there's a company that sits right in
+
+00:01:28.620 --> 00:01:30.220
+the middle of all all this, and it's
+
+00:01:30.220 --> 00:01:32.660
+called Hugging Face. Many people haven't
+
+00:01:32.660 --> 00:01:34.300
+heard of it, but if you're in the
+
+00:01:34.300 --> 00:01:36.379
+industry, you know it very well. And
+
+00:01:36.379 --> 00:01:38.660
+they recently uh were acquired by
+
+00:01:38.660 --> 00:01:40.860
+Nvidia. And the founder is quite
+
+00:01:40.860 --> 00:01:43.779
+outspoken on X.com. I've gotten to know
+
+00:01:43.779 --> 00:01:47.900
+him there, and he has become outspoken
+
+00:01:47.900 --> 00:01:50.379
+since Nvidia and the return of Jensen
+
+00:01:50.379 --> 00:01:52.220
+and
+
+00:01:52.220 --> 00:01:55.019
+since a lot of regulation and the
+
+00:01:55.019 --> 00:01:58.059
+begging for regulation by the large
+
+00:01:58.059 --> 00:02:00.252
+language model proprietary frontier
+
+00:02:00.252 --> 00:02:01.772
+companies
+
+00:02:01.772 --> 00:02:05.092
+has started to infect our political
+
+00:02:05.092 --> 00:02:07.092
+representatives in Washington, D.C.
+
+00:02:07.092 --> 00:02:09.052
+Welcome to the program, Clement
+
+00:02:09.052 --> 00:02:11.132
+Delangue. How are you, sir?
+
+00:02:11.132 --> 00:02:13.132
+>> Very good. Thank you for for having me.
+
+00:02:13.132 --> 00:02:15.012
+Really happy to do that.
+
+00:02:15.012 --> 00:02:16.892
+>> Yeah, it's great to have you here. For
+
+00:02:16.892 --> 00:02:20.812
+folks who don't know, Hugging Face is
+
+00:02:20.812 --> 00:02:24.652
+essentially a hub of open source models,
+
+00:02:24.652 --> 00:02:26.292
+open weight models. Maybe we could start
+
+00:02:26.292 --> 00:02:28.412
+there and you could explain the business
+
+00:02:28.412 --> 00:02:31.012
+of Hugging Face, what you do, and why
+
+00:02:31.012 --> 00:02:33.052
+Nvidia coveted it so much that they
+
+00:02:33.052 --> 00:02:34.972
+acquired it for over $10 billion.
+
+00:02:34.972 --> 00:02:35.712
+>> Yeah.
+
+00:02:35.712 --> 00:02:37.912
+Yeah, we've been lucky to become the
+
+00:02:37.912 --> 00:02:40.272
+most popular platform for AI builders.
+
+00:02:40.272 --> 00:02:42.672
+We have like 20 million AI builders
+
+00:02:42.672 --> 00:02:44.232
+using the platform, the Hugging Face
+
+00:02:44.232 --> 00:02:47.512
+platform, to find models, data sets, and
+
+00:02:47.512 --> 00:02:49.112
+build kind of like AI applications
+
+00:02:49.112 --> 00:02:50.952
+themselves. So there's like 3 million
+
+00:02:50.952 --> 00:02:53.832
+models on Hugging Face, 1 million data
+
+00:02:53.832 --> 00:02:56.712
+sets, uh everything free uh for for
+
+00:02:56.712 --> 00:02:58.912
+everyone to use, especially all these
+
+00:02:58.912 --> 00:03:01.352
+kind of like more specialized, uh
+
+00:03:01.352 --> 00:03:04.032
+customized smaller models that you can
+
+00:03:04.032 --> 00:03:06.472
+use for for a lot of different AI AI
+
+00:03:06.472 --> 00:03:08.592
+tasks. So as I mentioned, we've become
+
+00:03:08.592 --> 00:03:10.272
+kind of like the most popular platform
+
+00:03:10.272 --> 00:03:13.552
+for for AI builders to to use. Uh and
+
+00:03:13.552 --> 00:03:15.392
+and in a few months, we're going to join
+
+00:03:15.392 --> 00:03:18.272
+Nvidia as as they announced their their
+
+00:03:18.272 --> 00:03:20.272
+intention to acquire us.
+
+00:03:20.272 --> 00:03:22.272
+>> And for people who don't know, there are
+
+00:03:22.272 --> 00:03:24.072
+many of these open source models. You
+
+00:03:24.072 --> 00:03:26.712
+host thousands of them. There are quite
+
+00:03:26.712 --> 00:03:28.752
+a few popular ones that maybe people
+
+00:03:28.752 --> 00:03:31.512
+have heard of, like DeepSeek or GLM,
+
+00:03:31.512 --> 00:03:33.032
+Nemotron,
+
+00:03:33.032 --> 00:03:34.912
+Thinking Machines. We have some American
+
+00:03:34.912 --> 00:03:38.192
+ones and we have some Chinese ones. And
+
+00:03:38.192 --> 00:03:41.552
+that does get to a bit of the core of
+
+00:03:41.552 --> 00:03:44.992
+this. People are very concerned about
+
+00:03:44.992 --> 00:03:47.392
+open source models coming out of China.
+
+00:03:47.392 --> 00:03:49.552
+They're also concerned about cutting
+
+00:03:49.552 --> 00:03:51.952
+edge chips from Nvidia winding up in
+
+00:03:51.952 --> 00:03:54.952
+China. What can you tell folks in the
+
+00:03:54.952 --> 00:03:57.672
+West here about open source models
+
+00:03:57.672 --> 00:03:59.672
+originating from China, how good they
+
+00:03:59.672 --> 00:04:00.492
+are?
+
+00:04:00.492 --> 00:04:00.632
+>> Yeah.
+
+00:04:00.632 --> 00:04:02.552
+>> And then what's the state of the
+
+00:04:02.552 --> 00:04:03.194
+American
+
+00:04:03.194 --> 00:04:04.914
+>> open source models? And why are open
+
+00:04:04.914 --> 00:04:07.394
+source models generally so important in
+
+00:04:07.394 --> 00:04:09.714
+your mind to humanity and businesses?
+
+00:04:09.714 --> 00:04:11.194
+>> So first, I think it's important for
+
+00:04:11.194 --> 00:04:13.114
+people to understand the type and the
+
+00:04:13.114 --> 00:04:15.634
+kinds of models that that are there.
+
+00:04:15.634 --> 00:04:17.553
+Remember, I think a few days ago, Dario
+
+00:04:17.553 --> 00:04:20.874
+said, you know, Zuck and uh, you know,
+
+00:04:20.874 --> 00:04:24.354
+Jensen don't really understand AI. Um,
+
+00:04:24.354 --> 00:04:26.874
+and and, you know, what what I argue is
+
+00:04:26.874 --> 00:04:28.874
+that it it doesn't either because it
+
+00:04:28.874 --> 00:04:31.274
+doesn't seek out like the full range of
+
+00:04:31.274 --> 00:04:32.734
+AI models.
+
+00:04:32.734 --> 00:04:34.574
+On Hugging Face, like the 20 million AI
+
+00:04:34.574 --> 00:04:38.534
+builders, 99% of them are building kind
+
+00:04:38.534 --> 00:04:42.294
+of like smaller, more mundane,
+
+00:04:42.294 --> 00:04:46.534
+specialized models like uh, you know, uh
+
+00:04:46.534 --> 00:04:50.214
+search for search, for translation,
+
+00:04:50.214 --> 00:04:52.814
+you know, for weather prediction.
+
+00:04:52.814 --> 00:04:55.014
+Really kind of like the kind of models
+
+00:04:55.014 --> 00:04:57.614
+that are not, you know, as risky and as
+
+00:04:57.614 --> 00:04:59.654
+dangerous as what, you know, Anthropic
+
+00:04:59.654 --> 00:05:01.494
+is focusing on, right? Like they're
+
+00:05:01.494 --> 00:05:03.814
+focusing more on, you know, our side,
+
+00:05:03.814 --> 00:05:06.214
+cyber security, you know, they they they
+
+00:05:06.214 --> 00:05:08.914
+built the wet lab now, biology.
+
+00:05:08.914 --> 00:05:11.914
+Uh, it's it's very different usage uh
+
+00:05:11.914 --> 00:05:13.674
+from what you see from Anthropic than,
+
+00:05:13.674 --> 00:05:15.194
+you know, what you see on Hugging Face,
+
+00:05:15.194 --> 00:05:17.394
+which is mostly kind of like the long
+
+00:05:17.394 --> 00:05:20.194
+tail of like all sorts of AI that is
+
+00:05:20.194 --> 00:05:22.314
+really kind of like uh all different use
+
+00:05:22.314 --> 00:05:22.994
+cases.
+
+00:05:22.994 --> 00:05:25.354
+>> You might call them verticalized uh in
+
+00:05:25.354 --> 00:05:28.194
+some ways. And the distance between the
+
+00:05:28.194 --> 00:05:29.474
+frontier models
+
+00:05:29.474 --> 00:05:29.994
+>> Yeah.
+
+00:05:29.994 --> 00:05:33.034
+>> and the latest models uh from the open
+
+00:05:33.034 --> 00:05:35.354
+source community, in your estimation,
+
+00:05:35.354 --> 00:05:37.434
+running Hugging Face, which is the
+
+00:05:37.434 --> 00:05:39.874
+number one place for these to be used,
+
+00:05:39.874 --> 00:05:42.594
+what's the the difference today? And
+
+00:05:42.594 --> 00:05:44.154
+what's the difference for say the
+
+00:05:44.154 --> 00:05:46.594
+average user? If I use Grokbot every
+
+00:05:46.594 --> 00:05:50.834
+day, if I use very rudimentary business
+
+00:05:50.834 --> 00:05:53.154
+cases, hey, do this spreadsheet, make me
+
+00:05:53.154 --> 00:05:55.714
+a report, summarize this article, do
+
+00:05:55.714 --> 00:05:57.414
+some web research for me.
+
+00:05:57.414 --> 00:05:58.934
+What's the difference between like the
+
+00:05:58.934 --> 00:06:03.294
+latest GLM, the latest DeepSeek, and the
+
+00:06:03.294 --> 00:06:07.535
+frontier models from uh OpenAI and
+
+00:06:07.535 --> 00:06:10.255
+Anthropic Claude specifically.
+
+00:06:10.255 --> 00:06:12.215
+>> So in a a lot of different tasks
+
+00:06:12.215 --> 00:06:14.095
+actually open source is the frontier.
+
+00:06:14.095 --> 00:06:15.455
+For example, if you look at a
+
+00:06:15.455 --> 00:06:18.215
+translation, if you look at search, uh
+
+00:06:18.215 --> 00:06:19.535
+you know, open source is very much at
+
+00:06:19.535 --> 00:06:22.735
+the frontier. One one task where it's
+
+00:06:22.735 --> 00:06:24.895
+not at the frontier is as you mentioned,
+
+00:06:24.895 --> 00:06:27.335
+more like generalist large language
+
+00:06:27.335 --> 00:06:29.295
+models, right? Like the types that, you
+
+00:06:29.295 --> 00:06:30.975
+know, OpenAI and Anthropic are are
+
+00:06:30.975 --> 00:06:35.495
+doing. In our la latest uh state of uh
+
+00:06:35.495 --> 00:06:37.495
+open source AI that we released a few
+
+00:06:37.495 --> 00:06:41.175
+weeks ago, we estimated that uh on on
+
+00:06:41.175 --> 00:06:44.775
+that use case uh open source was two to
+
+00:06:44.775 --> 00:06:46.775
+five months
+
+00:06:46.775 --> 00:06:50.495
+later than uh the frontier.
+
+00:06:50.495 --> 00:06:53.695
+Um and it was coming out uh around six
+
+00:06:53.695 --> 00:06:56.855
+times cheaper than the frontier when
+
+00:06:56.855 --> 00:06:58.935
+when it does. So it's uh it's a little
+
+00:06:58.935 --> 00:07:01.175
+bit behind, but also it's it's a lot
+
+00:07:01.175 --> 00:07:01.895
+more affordable.
+
+00:07:01.895 --> 00:07:03.375
+>> And what are you seeing in terms of
+
+00:07:03.375 --> 00:07:07.975
+usage from say enterprises? Consumers
+
+00:07:07.975 --> 00:07:09.815
+don't really have access to open source
+
+00:07:09.815 --> 00:07:12.095
+right now. They kind of use ChatGPT,
+
+00:07:12.095 --> 00:07:13.415
+they use Gemini.
+
+00:07:13.415 --> 00:07:15.375
+If they're not seeking it out, they
+
+00:07:15.375 --> 00:07:17.175
+wouldn't run into it, correct?
+
+00:07:17.175 --> 00:07:19.215
+>> Yeah, even though we're starting to see
+
+00:07:19.215 --> 00:07:21.855
+more and more consumer usage in local
+
+00:07:21.855 --> 00:07:22.895
+AI.
+
+00:07:22.895 --> 00:07:25.735
+Uh so local AI is basically running a
+
+00:07:25.735 --> 00:07:28.975
+model directly on your computer or on
+
+00:07:28.975 --> 00:07:31.375
+your smartphone instead of sending it
+
+00:07:31.375 --> 00:07:33.495
+to, you know, OpenAI and Tropic sending
+
+00:07:33.495 --> 00:07:34.935
+it to the cloud.
+
+00:07:34.935 --> 00:07:36.095
+Uh and we're seeing more and more
+
+00:07:36.095 --> 00:07:39.335
+consumers using that because it makes it
+
+00:07:39.335 --> 00:07:42.295
+private, right? The data stays on your
+
+00:07:42.295 --> 00:07:44.455
+laptop or on your phone.
+
+00:07:44.455 --> 00:07:46.535
+And it also makes it uh practically
+
+00:07:46.535 --> 00:07:49.055
+free, right? Because it runs on your
+
+00:07:49.055 --> 00:07:51.655
+device that uh you already bought. Uh
+
+00:07:51.655 --> 00:07:53.575
+and so we're seeing a little bit of uh
+
+00:07:53.575 --> 00:07:57.055
+consumer usage uh for for local AI.
+
+00:07:57.055 --> 00:07:59.095
+With sometimes models you mentioned uh
+
+00:07:59.095 --> 00:08:01.415
+Thinking Machine. There's like uh
+
+00:08:01.415 --> 00:08:05.535
+Inkling mini uh that is I think uh 30
+
+00:08:05.535 --> 00:08:08.617
+billion 30 billion parameter but three
+
+00:08:08.617 --> 00:08:10.897
+billion active that you can run on your
+
+00:08:10.897 --> 00:08:14.057
+Mac. Um that uh that is becoming quite
+
+00:08:14.057 --> 00:08:15.057
+popular actually.
+
+00:08:15.057 --> 00:08:18.257
+>> So, there are some theories here that uh
+
+00:08:18.257 --> 00:08:20.337
+regulation, which people have been
+
+00:08:20.337 --> 00:08:22.377
+calling for, certain people are calling,
+
+00:08:22.377 --> 00:08:24.657
+hey, regulate the industry. We can't
+
+00:08:24.657 --> 00:08:28.377
+control the models we've created.
+
+00:08:28.377 --> 00:08:30.857
+Specifically, Anthropic has banged on
+
+00:08:30.857 --> 00:08:32.697
+this drum over and over again. And
+
+00:08:32.697 --> 00:08:35.656
+finally, uh after a lot of convincing,
+
+00:08:35.656 --> 00:08:38.577
+they've got Washington DC ready to start
+
+00:08:38.577 --> 00:08:41.896
+regulating AI. So, I'm sure you've seen
+
+00:08:41.896 --> 00:08:44.057
+a couple of the different bills. What is
+
+00:08:44.057 --> 00:08:48.097
+at stake here if we start putting
+
+00:08:48.097 --> 00:08:51.097
+guardrails and regulations on open
+
+00:08:51.097 --> 00:08:53.977
+source models and all LLMs?
+
+00:08:53.977 --> 00:08:55.697
+How does that practically work? Because
+
+00:08:55.697 --> 00:08:58.337
+if it's an open source project, anybody
+
+00:08:58.337 --> 00:09:00.457
+can contribute to it. They're typically
+
+00:09:00.457 --> 00:09:03.537
+nonprofits or there's no organization
+
+00:09:03.537 --> 00:09:05.257
+even behind them. Sometimes there is.
+
+00:09:05.257 --> 00:09:06.737
+So, maybe you can talk a little bit
+
+00:09:06.737 --> 00:09:09.017
+about what is the regulation? Any of
+
+00:09:09.017 --> 00:09:10.937
+those that regulation makes sense to you
+
+00:09:10.937 --> 00:09:11.617
+or not?
+
+00:09:11.617 --> 00:09:13.257
+>> Well, it's it's always a tradeoff,
+
+00:09:13.257 --> 00:09:15.337
+right? Uh I, I'm French, as you can hear
+
+00:09:15.337 --> 00:09:17.057
+from my accent, so I I know a thing or
+
+00:09:17.057 --> 00:09:19.337
+two about, you know, over regulation,
+
+00:09:19.337 --> 00:09:21.497
+and I think it's it's a it's a danger
+
+00:09:21.497 --> 00:09:23.257
+that we should we should avoid as much
+
+00:09:23.257 --> 00:09:25.617
+as possible in the US, especially when
+
+00:09:25.617 --> 00:09:28.057
+you're talking about such a foundational
+
+00:09:28.057 --> 00:09:29.937
+technology that has so many different
+
+00:09:29.937 --> 00:09:31.237
+use cases.
+
+00:09:31.237 --> 00:09:32.997
+As I as I mentioned, you know, I mean
+
+00:09:32.997 --> 00:09:35.917
+the use cases of uh Anthropic and OpenAI
+
+00:09:35.917 --> 00:09:38.517
+are not the use cases of AI in in
+
+00:09:38.517 --> 00:09:41.637
+general. Uh so you want to be nuanced to
+
+00:09:41.637 --> 00:09:44.197
+uh make sure uh that that you don't
+
+00:09:44.197 --> 00:09:46.637
+damage or slow down the positive use
+
+00:09:46.637 --> 00:09:50.277
+cases by fear of kind of like the the
+
+00:09:50.277 --> 00:09:52.397
+risky use cases.
+
+00:09:52.397 --> 00:09:55.477
+What we've seen in practice uh for AI,
+
+00:09:55.477 --> 00:09:57.397
+but it's actually the same for software,
+
+00:09:57.397 --> 00:09:59.477
+that the most efficient is not to
+
+00:09:59.477 --> 00:10:01.877
+regulate kind of like the whole field,
+
+00:10:01.877 --> 00:10:04.717
+but more regulate like use case by use
+
+00:10:04.717 --> 00:10:06.897
+case based on the actual risks.
+
+00:10:06.897 --> 00:10:08.557
+>> What would be an example of that use
+
+00:10:08.557 --> 00:10:10.938
+case by use regulation.
+
+00:10:10.938 --> 00:10:13.458
+>> An example is cyber security, right?
+
+00:10:13.458 --> 00:10:15.138
+Obviously, we've been we've been in the
+
+00:10:15.138 --> 00:10:17.538
+front row seats uh being kind of like
+
+00:10:17.538 --> 00:10:19.858
+the first company to publicly disclose
+
+00:10:19.858 --> 00:10:21.818
+an agent cyber attack.
+
+00:10:21.818 --> 00:10:23.938
+There could be some really useful
+
+00:10:23.938 --> 00:10:27.258
+regulation around uh transparency for
+
+00:10:27.258 --> 00:10:29.658
+cyber attacks. For example, you know,
+
+00:10:29.658 --> 00:10:33.458
+mandatory disclosures of cyber attack
+
+00:10:33.458 --> 00:10:35.618
+would kind of like uh empower everyone
+
+00:10:35.618 --> 00:10:37.778
+to learn from them and to adapt from
+
+00:10:37.778 --> 00:10:39.578
+them wherever they are in the world.
+
+00:10:39.578 --> 00:10:40.018
+>> Yeah.
+
+00:10:40.018 --> 00:10:42.098
+>> Uh that that would be kind of like uh in
+
+00:10:42.098 --> 00:10:44.738
+my opinion, a good example of use case
+
+00:10:44.738 --> 00:10:47.178
+specific regulation that would be very
+
+00:10:47.178 --> 00:10:48.338
+impactful for the field.
+
+00:10:48.338 --> 00:10:50.378
+>> Let's talk about that attack that
+
+00:10:50.378 --> 00:10:52.818
+occurred back in July, I believe it was,
+
+00:10:52.818 --> 00:10:55.298
+which is only less than 6 months ago,
+
+00:10:55.298 --> 00:10:57.718
+but it feels like 6 years ago.
+
+00:10:57.718 --> 00:11:00.638
+Um you found out from your people, I'm
+
+00:11:00.638 --> 00:11:03.238
+assuming they woke you up or told you,
+
+00:11:03.238 --> 00:11:05.358
+hey, we're under a cyber attack and it's
+
+00:11:05.358 --> 00:11:08.398
+quite serious. And it looks like the
+
+00:11:08.398 --> 00:11:12.238
+attack is OpenAI's IP addresses. So when
+
+00:11:12.238 --> 00:11:14.398
+did you find out about this and how did
+
+00:11:14.398 --> 00:11:15.958
+you find out about it? Take us to that
+
+00:11:15.958 --> 00:11:17.598
+moment in time and paint a picture,
+
+00:11:17.598 --> 00:11:17.758
+Clem.
+
+00:11:17.758 --> 00:11:18.598
+>> Yeah.
+
+00:11:18.598 --> 00:11:19.758
+Yeah. It was just
+
+00:11:19.758 --> 00:11:20.038
+>> Where were you?
+
+00:11:20.038 --> 00:11:23.998
+>> It was just a little bit after uh uh 4th
+
+00:11:23.998 --> 00:11:26.238
+of July and after Bastille Day in
+
+00:11:26.238 --> 00:11:27.758
+France. So I don't know if I would
+
+00:11:27.758 --> 00:11:29.298
+remember we were actually in vacation.
+
+00:11:29.298 --> 00:11:29.958
+Yeah, it was actually
+
+00:11:29.958 --> 00:11:30.358
+>> July 14th.
+
+00:11:30.358 --> 00:11:33.118
+>> Yeah. like a lot of team members were uh
+
+00:11:33.118 --> 00:11:36.478
+kind of in uh vacation. Our head of
+
+00:11:36.478 --> 00:11:39.558
+security was was famously in Ibiza uh
+
+00:11:39.558 --> 00:11:41.418
+you know, partying
+
+00:11:41.418 --> 00:11:44.298
+uh when when uh when it happened. Uh and
+
+00:11:44.298 --> 00:11:46.378
+the interesting thing is that uh at the
+
+00:11:46.378 --> 00:11:48.418
+beginning, we weren't so concerned about
+
+00:11:48.418 --> 00:11:50.738
+it because the goal of the cyber attack
+
+00:11:50.738 --> 00:11:52.858
+seemed quite narrow. It was basically
+
+00:11:52.858 --> 00:11:55.018
+kind of like to get a data set. But then
+
+00:11:55.018 --> 00:11:57.138
+we noticed that it was very unusual. The
+
+00:11:57.138 --> 00:11:59.938
+the number of actions that was taken, I
+
+00:11:59.938 --> 00:12:02.938
+think it was 17,000 different kind of
+
+00:12:02.938 --> 00:12:05.938
+like uh actions in uh in just a few
+
+00:12:05.938 --> 00:12:07.498
+days.
+
+00:12:07.498 --> 00:12:09.858
+So so we understood by analyzing the
+
+00:12:09.858 --> 00:12:13.539
+logs, analyzing the actions that it it
+
+00:12:13.539 --> 00:12:17.659
+to be a an agent driven attack, an AI
+
+00:12:17.659 --> 00:12:21.499
+driven attack. Um we uh managed to kind
+
+00:12:21.499 --> 00:12:24.019
+of like defend ourselves interestingly
+
+00:12:24.019 --> 00:12:26.979
+uh using an open source uh model uh
+
+00:12:26.979 --> 00:12:28.899
+because we were blocked by the guard
+
+00:12:28.899 --> 00:12:31.139
+rails of the frontier APIs.
+
+00:12:31.139 --> 00:12:33.499
+And then we disclosed about it. Uh we
+
+00:12:33.499 --> 00:12:35.379
+wrote a blog post about it without
+
+00:12:35.379 --> 00:12:38.099
+knowing that it was OpenAI. Uh it was on
+
+00:12:38.099 --> 00:12:40.339
+a Friday and then on a Monday we got a
+
+00:12:40.339 --> 00:12:41.999
+call from uh OpenAI.
+
+00:12:41.999 --> 00:12:44.379
+Hey guys, uh we think we've we've read
+
+00:12:44.379 --> 00:12:44.619
+your blog post.
+
+00:12:44.619 --> 00:12:46.219
+>> Now wait, who calls you? Is it Sam
+
+00:12:46.219 --> 00:12:48.619
+Altman, CEO to CEO? How does that call
+
+00:12:48.619 --> 00:12:50.659
+go down? Cuz this is an uncomfortable
+
+00:12:50.659 --> 00:12:53.699
+moment for a major professional trillion
+
+00:12:53.699 --> 00:12:55.139
+dollar company.
+
+00:12:55.139 --> 00:12:55.259
+>> Yeah.
+
+00:12:55.259 --> 00:12:56.539
+>> Does does Sam call you?
+
+00:12:56.539 --> 00:12:58.019
+>> Yeah, yeah. Yeah, it was Sam.
+
+00:12:58.019 --> 00:12:59.579
+>> What does he say? What's the first
+
+00:12:59.579 --> 00:13:00.979
+sentence out of mouth? Hey, I'm sorry I
+
+00:13:00.979 --> 00:13:02.779
+have to tell you something. What exactly
+
+00:13:02.779 --> 00:13:03.539
+did he say?
+
+00:13:03.539 --> 00:13:05.139
+>> Yeah, I mean, I don't remember the the
+
+00:13:05.139 --> 00:13:07.259
+exact words, but uh yeah, it was kind of
+
+00:13:07.259 --> 00:13:09.099
+like something like that. In a way, uh
+
+00:13:09.099 --> 00:13:11.019
+you know, we read your blog post and uh
+
+00:13:11.019 --> 00:13:13.379
+you know, it looks like it came from us.
+
+00:13:13.379 --> 00:13:14.779
+>> Yeah. Wow.
+
+00:13:14.779 --> 00:13:16.979
+>> So uh that that was pretty pretty
+
+00:13:16.979 --> 00:13:18.299
+incredible.
+
+00:13:18.299 --> 00:13:20.139
+Um and you know, since then we've we've
+
+00:13:20.139 --> 00:13:22.939
+learned a lot more about it. Uh to be
+
+00:13:22.939 --> 00:13:24.539
+honest, it's it's quite incredible
+
+00:13:24.539 --> 00:13:26.059
+because uh I don't know if you've seen,
+
+00:13:26.059 --> 00:13:28.779
+but even a few days ago, we we learned a
+
+00:13:28.779 --> 00:13:30.379
+bit more about it. There was an article
+
+00:13:30.379 --> 00:13:33.979
+in Fortune, uh, explaining how, uh, on
+
+00:13:33.979 --> 00:13:35.619
+on their side, there was some sort of,
+
+00:13:35.619 --> 00:13:39.339
+like, a a a security, uh, warning that
+
+00:13:39.339 --> 00:13:40.899
+happened a little bit before the
+
+00:13:40.899 --> 00:13:43.979
+attacks, and the the researchers, uh, in
+
+00:13:43.979 --> 00:13:46.259
+charge for the system that did our cyber
+
+00:13:46.259 --> 00:13:49.059
+attack either, you know, ignored it, it
+
+00:13:49.059 --> 00:13:51.099
+wasn't enforced, or or they weren't
+
+00:13:51.099 --> 00:13:52.459
+aware of it.
+
+00:13:52.459 --> 00:13:56.059
+Uh but it speaks to uh in my opinion,
+
+00:13:56.059 --> 00:13:58.299
+the the lack of transparency that we
+
+00:13:58.299 --> 00:14:00.579
+still have on these things uh and on a
+
+00:14:00.579 --> 00:14:03.059
+lot of other, you know, cyber attacks.
+
+00:14:03.059 --> 00:14:04.779
+Now, it's not just OpenAI, you know, not
+
+00:14:04.779 --> 00:14:07.339
+not to single them out. Every, I think,
+
+00:14:07.339 --> 00:14:10.459
+Frontier AI labs right now and and every
+
+00:14:10.459 --> 00:14:13.179
+company has uh a problem in terms of
+
+00:14:13.179 --> 00:14:15.019
+transparency of these cyber attacks
+
+00:14:15.019 --> 00:14:18.501
+right now, which uh makes makes it uh in
+
+00:14:18.501 --> 00:14:20.221
+my opinion more challenging for for the
+
+00:14:20.221 --> 00:14:21.101
+field to adapt.
+
+00:14:21.101 --> 00:14:23.221
+>> Explain to folks in the audience who
+
+00:14:23.221 --> 00:14:25.421
+maybe don't understand or, you know,
+
+00:14:25.421 --> 00:14:27.261
+aren't in the weeds of cyber security
+
+00:14:27.261 --> 00:14:28.701
+day in and day out.
+
+00:14:28.701 --> 00:14:31.421
+What happened with these frontier labs,
+
+00:14:31.421 --> 00:14:34.421
+how powerful they became, and why cyber
+
+00:14:34.421 --> 00:14:36.581
+went from being like we'd hear about it
+
+00:14:36.581 --> 00:14:38.261
+every year or two, there would be some
+
+00:14:38.261 --> 00:14:40.101
+big event.
+
+00:14:40.101 --> 00:14:41.541
+It would get, you know, there'd be a
+
+00:14:41.541 --> 00:14:43.301
+ransom and obviously there were smaller
+
+00:14:43.301 --> 00:14:45.461
+things that occurred, but it felt like
+
+00:14:45.461 --> 00:14:47.701
+it was on some yearly or every other
+
+00:14:47.701 --> 00:14:49.581
+year cadence. Now it feels like every
+
+00:14:49.581 --> 00:14:51.861
+week we have multiple things being
+
+00:14:51.861 --> 00:14:53.881
+attacked and taken down.
+
+00:14:53.881 --> 00:14:56.321
+What does AI, specifically the frontier
+
+00:14:56.321 --> 00:14:59.001
+models, what what are they enabling that
+
+00:14:59.001 --> 00:15:00.361
+didn't exist before?
+
+00:15:00.361 --> 00:15:02.441
+>> So what people have to understand is
+
+00:15:02.441 --> 00:15:05.361
+that in AI, there are very, very strong
+
+00:15:05.361 --> 00:15:07.921
+natural tendencies for concentration of
+
+00:15:07.921 --> 00:15:09.701
+power and capabilities.
+
+00:15:09.701 --> 00:15:11.681
+Uh what's been happening in the past few
+
+00:15:11.681 --> 00:15:14.961
+years is that some frontier labs uh
+
+00:15:14.961 --> 00:15:17.681
+started really concentrated the majority
+
+00:15:17.681 --> 00:15:19.921
+of the talent,
+
+00:15:19.921 --> 00:15:23.761
+the majority of the training data, and
+
+00:15:23.761 --> 00:15:26.141
+the majority of the compute.
+
+00:15:26.141 --> 00:15:27.861
+Right? And kind of like
+
+00:15:27.861 --> 00:15:28.781
+>> Okay.
+
+00:15:28.781 --> 00:15:31.541
+>> gathering all of that, gathering much
+
+00:15:31.541 --> 00:15:34.421
+more of these three things than uh most
+
+00:15:34.421 --> 00:15:38.061
+most other companies, um is leading them
+
+00:15:38.061 --> 00:15:40.421
+to be able to build like stronger
+
+00:15:40.421 --> 00:15:43.981
+capabilities, stronger AI capabilities
+
+00:15:43.981 --> 00:15:45.821
+than most other companies, right?
+
+00:15:45.821 --> 00:15:46.381
+>> Got it.
+
+00:15:46.381 --> 00:15:47.981
+>> And then at some point, it creates a
+
+00:15:47.981 --> 00:15:51.301
+risk because you have one organization
+
+00:15:51.301 --> 00:15:55.341
+that has a level of uh capabilities uh
+
+00:15:55.341 --> 00:15:57.741
+that is completely asymmetric with the
+
+00:15:57.741 --> 00:15:59.741
+rest of the organizations.
+
+00:15:59.741 --> 00:16:02.061
+And when you apply that to something
+
+00:16:02.061 --> 00:16:04.541
+like cyber security uh and cyber
+
+00:16:04.541 --> 00:16:06.741
+security capabilities, then it creates a
+
+00:16:06.741 --> 00:16:08.421
+massive risk because you have some
+
+00:16:08.421 --> 00:16:11.141
+systems that are very powerful that can
+
+00:16:11.141 --> 00:16:13.461
+kind of like find weaknesses, that can
+
+00:16:13.461 --> 00:16:17.821
+find bugs, that can find exploits
+
+00:16:17.821 --> 00:16:20.802
+uh that are attacking systems that don't
+
+00:16:20.802 --> 00:16:23.562
+have these capabilities. Which is why we
+
+00:16:23.562 --> 00:16:25.362
+need more powerful open source models.
+
+00:16:25.362 --> 00:16:27.682
+For example, in our case, to to defend
+
+00:16:27.682 --> 00:16:29.402
+ourselves when some of these problems
+
+00:16:29.402 --> 00:16:29.802
+happen.
+
+00:16:29.802 --> 00:16:32.562
+>> So this is a great irony. They have a
+
+00:16:32.562 --> 00:16:35.002
+flywheel now. They have all of these
+
+00:16:35.002 --> 00:16:36.722
+researchers. They've got the leading
+
+00:16:36.722 --> 00:16:40.202
+talent. They acquired through various
+
+00:16:40.202 --> 00:16:43.362
+means, some legal, some uh legal cases
+
+00:16:43.362 --> 00:16:45.082
+are still pending and other ones have
+
+00:16:45.082 --> 00:16:47.102
+been settled, training data.
+
+00:16:47.102 --> 00:16:49.122
+And then finally, you have the raw
+
+00:16:49.122 --> 00:16:50.882
+amount of compute. You put all that
+
+00:16:50.882 --> 00:16:53.882
+together. It's like one village with
+
+00:16:53.882 --> 00:16:55.922
+bows and arrows and the other village
+
+00:16:55.922 --> 00:16:59.942
+gets gunpowder. They get tanks. It's not
+
+00:16:59.942 --> 00:17:02.702
+a fair fight anymore. And then the irony
+
+00:17:02.702 --> 00:17:07.022
+of ironies is these frontier labs do not
+
+00:17:07.022 --> 00:17:09.062
+give access
+
+00:17:09.062 --> 00:17:11.942
+to their tools
+
+00:17:11.942 --> 00:17:13.862
+unless you pay them inordinate amounts
+
+00:17:13.862 --> 00:17:15.621
+of money, from what I understand. In
+
+00:17:15.621 --> 00:17:17.501
+order to be part of the frontier group
+
+00:17:17.501 --> 00:17:19.381
+and get access to the latest and
+
+00:17:19.381 --> 00:17:21.302
+greatest tools, you have to be spending
+
+00:17:21.302 --> 00:17:22.782
+a large amount of money, from what I
+
+00:17:22.782 --> 00:17:24.542
+understand with the frontier labs, which
+
+00:17:24.542 --> 00:17:27.582
+means, in some ways you know the the the
+
+00:17:27.582 --> 00:17:29.502
+most cynical look at it is it's a
+
+00:17:29.502 --> 00:17:32.022
+protection racket. Either spend 10, $20
+
+00:17:32.022 --> 00:17:34.062
+million a month with us to get access to
+
+00:17:34.062 --> 00:17:36.702
+those latest and greatest tools, or else
+
+00:17:36.702 --> 00:17:38.182
+you're on your own when it comes to
+
+00:17:38.182 --> 00:17:39.602
+cyber security. What do you think of
+
+00:17:39.602 --> 00:17:42.362
+that criticism that we hear on X all the
+
+00:17:42.362 --> 00:17:43.402
+time?
+
+00:17:43.402 --> 00:17:45.802
+>> Yeah, I mean, uh it's absolutely
+
+00:17:45.802 --> 00:17:48.802
+critical uh for any company to have
+
+00:17:48.802 --> 00:17:51.122
+access to different grades, different
+
+00:17:51.122 --> 00:17:53.522
+levels of AI systems, from the most
+
+00:17:53.522 --> 00:17:55.802
+expensive to the most affordable ones,
+
+00:17:55.802 --> 00:17:57.882
+to almost like the free one.
+
+00:17:57.882 --> 00:18:00.882
+Um I I don't know if you were hearing to
+
+00:18:00.882 --> 00:18:03.442
+you were listening to uh Jensen's first
+
+00:18:03.442 --> 00:18:05.682
+interview uh that was released today,
+
+00:18:05.682 --> 00:18:07.602
+but he explained how on cyber security,
+
+00:18:07.602 --> 00:18:10.722
+you want uh companies to be able to
+
+00:18:10.722 --> 00:18:16.602
+deploy swarm of almost free agents to
+
+00:18:16.602 --> 00:18:18.882
+defend themselves against kind of like
+
+00:18:18.882 --> 00:18:21.663
+much more expensive systems. And that's
+
+00:18:21.663 --> 00:18:24.463
+the case for for many, many things. Uh
+
+00:18:24.463 --> 00:18:26.663
+you you want to have kind of like
+
+00:18:26.663 --> 00:18:29.143
+affordable AI for any company in the
+
+00:18:29.143 --> 00:18:31.203
+world to become an AI company.
+
+00:18:31.203 --> 00:18:34.823
+A small business, a startup, nonprofits,
+
+00:18:34.823 --> 00:18:37.543
+academia to be able to build AI
+
+00:18:37.543 --> 00:18:40.703
+themselves rather than depend and rent
+
+00:18:40.703 --> 00:18:42.783
+their AI system from one of the big
+
+00:18:42.783 --> 00:18:44.223
+frontier labs.
+
+00:18:44.223 --> 00:18:47.103
+>> So you get attacked, you defend
+
+00:18:47.103 --> 00:18:48.743
+yourself; but to defend yourself, just
+
+00:18:48.743 --> 00:18:50.783
+to put a real fine point on this, you
+
+00:18:50.783 --> 00:18:53.503
+needed to use open source models and I'm
+
+00:18:53.503 --> 00:18:56.783
+assuming ones that were obliterated, uh,
+
+00:18:56.783 --> 00:18:58.223
+that maybe didn't have as many
+
+00:18:58.223 --> 00:19:00.583
+guardrails on it whereas the frontier
+
+00:19:00.583 --> 00:19:03.463
+models are now not letting you use their
+
+00:19:03.463 --> 00:19:06.343
+tools for cyber security specifically or
+
+00:19:06.343 --> 00:19:08.463
+to do your own LLM training. So maybe
+
+00:19:08.463 --> 00:19:10.863
+you could talk about this announcement
+
+00:19:10.863 --> 00:19:12.983
+by Claude this week and Anthropic that
+
+00:19:12.983 --> 00:19:14.703
+they weren't going to let you use their
+
+00:19:14.703 --> 00:19:17.103
+models to do training to make
+
+00:19:17.103 --> 00:19:19.943
+competitive models. This seems to me to
+
+00:19:19.943 --> 00:19:21.823
+be one of the most anti-competitive
+
+00:19:21.823 --> 00:19:23.863
+things I've ever heard. It would be like
+
+00:19:23.863 --> 00:19:26.143
+Microsoft saying during the PC era, we
+
+00:19:26.143 --> 00:19:28.303
+made Windows, we made the PC. You can't
+
+00:19:28.303 --> 00:19:30.943
+use our PCs to make PCs or operating
+
+00:19:30.943 --> 00:19:34.043
+systems or we'll stop you.
+
+00:19:34.043 --> 00:19:37.123
+>> Yeah. And it and it makes the world more
+
+00:19:37.123 --> 00:19:39.443
+unsafe. You know, like it's it's a
+
+00:19:39.443 --> 00:19:41.723
+perfect example of what I call "AI
+
+00:19:41.723 --> 00:19:44.203
+virtue signaling," meaning that, you
+
+00:19:44.203 --> 00:19:46.403
+know, they put in place, for example,
+
+00:19:46.403 --> 00:19:48.963
+for cyber security, these guardrails
+
+00:19:48.963 --> 00:19:51.563
+because they think it's going to make
+
+00:19:51.563 --> 00:19:55.403
+the world safer because attackers are
+
+00:19:55.403 --> 00:19:58.203
+not going to be able to use our system.
+
+00:19:58.203 --> 00:20:00.363
+But what happens in reality is that the
+
+00:20:00.363 --> 00:20:03.683
+defenders like we were are not able to
+
+00:20:03.683 --> 00:20:05.763
+use it either.
+
+00:20:05.763 --> 00:20:08.003
+And uh when it comes to the attackers,
+
+00:20:08.003 --> 00:20:10.043
+actually, it's very easy for them to
+
+00:20:10.043 --> 00:20:13.723
+jailbreak these uh guardrails or to
+
+00:20:13.723 --> 00:20:16.483
+hack, you know, the frontier labs or to
+
+00:20:16.483 --> 00:20:20.683
+get access to uh models themselves.
+
+00:20:20.683 --> 00:20:24.465
+And so it actually, you know, hurts more
+
+00:20:24.465 --> 00:20:27.305
+good guys than the bad guys. And so it
+
+00:20:27.305 --> 00:20:27.385
+actually
+
+00:20:27.385 --> 00:20:29.265
+>> The bad guys find a way to get the tools
+
+00:20:29.265 --> 00:20:30.505
+is what you're saying.
+
+00:20:30.505 --> 00:20:33.505
+>> Yes, yes. And so it it's actually a
+
+00:20:33.505 --> 00:20:35.385
+perfect example of something that they
+
+00:20:35.385 --> 00:20:37.945
+do, in my opinion, with good intentions.
+
+00:20:37.945 --> 00:20:40.065
+I I don't really kind of like question
+
+00:20:40.065 --> 00:20:42.665
+their intentions,
+
+00:20:42.665 --> 00:20:46.505
+but in practice, I believe it ends up
+
+00:20:46.505 --> 00:20:48.665
+making the world more unsafe because of
+
+00:20:48.665 --> 00:20:51.265
+this reason and also because again, it
+
+00:20:51.265 --> 00:20:53.945
+concentrates all the capabilities, all
+
+00:20:53.945 --> 00:20:56.705
+the powers into kind of like fewer
+
+00:20:56.705 --> 00:20:57.505
+hands.
+
+00:20:57.505 --> 00:20:57.985
+>> Hm.
+
+00:20:57.985 --> 00:20:59.985
+>> Um and if you look at history, that's
+
+00:20:59.985 --> 00:21:01.865
+always when kind of like the biggest
+
+00:21:01.865 --> 00:21:03.465
+risks have been created, when you
+
+00:21:03.465 --> 00:21:06.225
+concentrate too much power, too much
+
+00:21:06.225 --> 00:21:08.585
+capabilities, too much wealth in the
+
+00:21:08.585 --> 00:21:09.765
+hands of a few.
+
+00:21:09.765 --> 00:21:12.605
+>> And right now, just uh at the taping of
+
+00:21:12.605 --> 00:21:14.685
+this, right before Christmas, uh and
+
+00:21:14.685 --> 00:21:16.525
+thank you for coming on Christmas week,
+
+00:21:16.525 --> 00:21:18.485
+because it's an important discussion. We
+
+00:21:18.485 --> 00:21:21.485
+have, over this holiday period, a bunch
+
+00:21:21.485 --> 00:21:25.325
+of lobbying to try to unravel the Nvidia
+
+00:21:25.325 --> 00:21:27.085
+acquisition of your company, Hugging
+
+00:21:27.085 --> 00:21:27.965
+Face.
+
+00:21:27.965 --> 00:21:30.725
+Now, they're trying to unravel it saying
+
+00:21:30.725 --> 00:21:32.805
+that this is going to create
+
+00:21:32.805 --> 00:21:36.445
+monopolistic issues for consumers. But
+
+00:21:36.445 --> 00:21:38.805
+this does not make much logical sense to
+
+00:21:38.805 --> 00:21:41.365
+anybody who understands the definition
+
+00:21:41.365 --> 00:21:43.245
+of open source software, which is nobody
+
+00:21:43.245 --> 00:21:45.445
+controls it. You can do what you want
+
+00:21:45.445 --> 00:21:47.325
+with it. You can download it, fork it,
+
+00:21:47.325 --> 00:21:50.885
+make it your own. So, and then you peel
+
+00:21:50.885 --> 00:21:54.165
+back the onion and it looks as though
+
+00:21:54.165 --> 00:21:57.885
+the lobbyists backed by Anthropic's
+
+00:21:57.885 --> 00:22:00.325
+employees and founders and investors,
+
+00:22:00.325 --> 00:22:03.605
+and some cohort of them are now trying
+
+00:22:03.605 --> 00:22:07.445
+to get this acquisition unravelled.
+
+00:22:07.445 --> 00:22:09.525
+What's going on here behind the scenes?
+
+00:22:09.525 --> 00:22:12.965
+Why are they trying to unravel this
+
+00:22:12.965 --> 00:22:15.605
+marriage of Nvidia and Hugging Face, the
+
+00:22:15.605 --> 00:22:17.565
+best chips in the world and the number
+
+00:22:17.565 --> 00:22:21.045
+one platform for open source large
+
+00:22:21.045 --> 00:22:22.405
+language models?
+
+00:22:22.405 --> 00:22:23.925
+>> I mean, first, I think you're absolutely
+
+00:22:23.925 --> 00:22:26.266
+right. Uh you know, the vast majority
+
+00:22:26.266 --> 00:22:28.906
+what we do is is open source, open
+
+00:22:28.906 --> 00:22:31.066
+models, open data sets. So anyone can
+
+00:22:31.066 --> 00:22:35.146
+copy them, can fork it, can compete with
+
+00:22:35.146 --> 00:22:38.626
+us. Um you know, and uh you you've
+
+00:22:38.626 --> 00:22:40.986
+probably seen kind of like the the
+
+00:22:40.986 --> 00:22:44.546
+public commitment that Nvidia has done
+
+00:22:44.546 --> 00:22:48.026
+um to to make us uh to keep us neutral,
+
+00:22:48.026 --> 00:22:49.906
+to keep us open.
+
+00:22:49.906 --> 00:22:51.506
+Uh and and they really
+
+00:22:51.506 --> 00:22:52.786
+>> What does that What does that mean in
+
+00:22:52.786 --> 00:22:54.586
+practice? When Nvidia says they're going
+
+00:22:54.586 --> 00:22:56.226
+to promise hugging face stays neutral,
+
+00:22:56.226 --> 00:22:57.146
+what does that mean?
+
+00:22:57.146 --> 00:22:59.266
+>> Well, it means to to keep operating as
+
+00:22:59.266 --> 00:23:00.946
+we've been operating, you know? I mean,
+
+00:23:00.946 --> 00:23:02.866
+we've we've been doing it for for 10
+
+00:23:02.866 --> 00:23:05.426
+years. Uh and you know, the success of
+
+00:23:05.426 --> 00:23:08.026
+the platform depends on our neutrality
+
+00:23:08.026 --> 00:23:10.826
+and on the trust that we get from from
+
+00:23:10.826 --> 00:23:12.086
+the community.
+
+00:23:12.086 --> 00:23:12.166
+So
+
+00:23:12.166 --> 00:23:14.246
+>> Neutral to models, neutral to weights,
+
+00:23:14.246 --> 00:23:16.246
+neutral to chips. I would think it's
+
+00:23:16.246 --> 00:23:18.886
+that last piece that they they that is
+
+00:23:18.886 --> 00:23:21.086
+important to some group of people.
+
+00:23:21.086 --> 00:23:23.166
+>> To the whole ecosystem. And uh, and I
+
+00:23:23.166 --> 00:23:25.246
+think what's what's important, and and I
+
+00:23:25.246 --> 00:23:27.926
+can share a little bit uh how this
+
+00:23:27.926 --> 00:23:31.166
+acquisition came about, but we we really
+
+00:23:31.166 --> 00:23:34.006
+started uh this summer by going to see
+
+00:23:34.006 --> 00:23:36.246
+Jensen and telling him, "We need more
+
+00:23:36.246 --> 00:23:38.886
+support for open source AI because so
+
+00:23:38.886 --> 00:23:41.606
+much of the power of the capabilities
+
+00:23:41.606 --> 00:23:43.886
+are concentrating uh behind closed
+
+00:23:43.886 --> 00:23:44.926
+doors."
+
+00:23:44.926 --> 00:23:47.326
+Um and and that's what he got excited
+
+00:23:47.326 --> 00:23:48.926
+about, right? He said, let's let's do
+
+00:23:48.926 --> 00:23:52.406
+it. And really really Nvidia wants to
+
+00:23:52.406 --> 00:23:55.186
+promote, support, scale open source AI.
+
+00:23:55.186 --> 00:23:56.946
+They've been doing it for years, right?
+
+00:23:56.946 --> 00:23:58.666
+If you look at what they've been doing
+
+00:23:58.666 --> 00:24:01.546
+with Nemotron that has become one of the
+
+00:24:01.546 --> 00:24:04.266
+most popular open source model uh from
+
+00:24:04.266 --> 00:24:06.906
+the US. Uh if you look at all their open
+
+00:24:06.906 --> 00:24:08.586
+source contributions, they've they've
+
+00:24:08.586 --> 00:24:11.426
+been proving for the past few years how
+
+00:24:11.426 --> 00:24:13.426
+uh you know, committed they are to to
+
+00:24:13.426 --> 00:24:16.106
+supporting open source. So, you know, we
+
+00:24:16.106 --> 00:24:19.746
+uh we super excited to to join them and
+
+00:24:19.746 --> 00:24:23.506
+for them to to support us to do like 10
+
+00:24:23.506 --> 00:24:25.706
+times more open source AI than what
+
+00:24:25.706 --> 00:24:27.426
+we've been doing for the past 10 years.
+
+00:24:27.426 --> 00:24:28.027
+>> Let's call
+
+00:24:28.027 --> 00:24:31.147
+>> what it is. This past year, OpenRouter,
+
+00:24:31.147 --> 00:24:33.067
+which is a contemporary of yours, you
+
+00:24:33.067 --> 00:24:34.947
+don't compete on everything, but
+
+00:24:34.947 --> 00:24:37.187
+OpenRouter, which was bought by Stripe,
+
+00:24:37.187 --> 00:24:38.867
+put out in their report that they saw a
+
+00:24:38.867 --> 00:24:39.547
+flip.
+
+00:24:39.547 --> 00:24:42.627
+20% of the tokens going through their
+
+00:24:42.627 --> 00:24:45.507
+system were open source at the beginning
+
+00:24:45.507 --> 00:24:46.867
+of the year and it ended the year at
+
+00:24:46.867 --> 00:24:49.707
+like 80%. So it literally flipped. I I
+
+00:24:49.707 --> 00:24:51.587
+don't think you have the proprietary
+
+00:24:51.587 --> 00:24:55.187
+models on your platform. So 100% of what
+
+00:24:55.187 --> 00:24:56.747
+you see is open source. But when you saw
+
+00:24:56.747 --> 00:24:59.627
+that statistics and in the same year,
+
+00:24:59.627 --> 00:25:01.987
+you see them trying to block this.
+
+00:25:01.987 --> 00:25:05.467
+Is it not obvious to everyone that open
+
+00:25:05.467 --> 00:25:07.987
+source is hit a level where it is
+
+00:25:07.987 --> 00:25:10.187
+actually a significant headwind to the
+
+00:25:10.187 --> 00:25:12.627
+frontier labs and that corporations,
+
+00:25:12.627 --> 00:25:14.827
+entrepreneurs are looking at this, and I
+
+00:25:14.827 --> 00:25:16.147
+know this because I invest in 100
+
+00:25:16.147 --> 00:25:19.227
+startups a year, they're looking at do
+
+00:25:19.227 --> 00:25:23.027
+we give Anthropic our uh money and
+
+00:25:23.027 --> 00:25:24.387
+tokens and enable them to be a
+
+00:25:24.387 --> 00:25:26.147
+competitor of ours? Or do we have an
+
+00:25:26.147 --> 00:25:30.107
+advantage in keeping our model open,
+
+00:25:30.107 --> 00:25:32.387
+keeping it on our own servers and not
+
+00:25:32.387 --> 00:25:34.547
+sharing our data and our learnings with
+
+00:25:34.547 --> 00:25:36.747
+the frontier labs? This should be
+
+00:25:36.747 --> 00:25:38.507
+obvious to everybody what's happening
+
+00:25:38.507 --> 00:25:39.307
+here, yes?
+
+00:25:39.307 --> 00:25:40.087
+>> Yeah.
+
+00:25:40.087 --> 00:25:42.847
+Yeah, and the interesting other data
+
+00:25:42.847 --> 00:25:46.847
+point in this OpenRouter uh study is
+
+00:25:46.847 --> 00:25:50.887
+that even though open uh source tokens
+
+00:25:50.887 --> 00:25:55.247
+represent almost 80% of the tokens, they
+
+00:25:55.247 --> 00:25:59.327
+represent, I think 31% of the spent.
+
+00:25:59.327 --> 00:25:59.567
+>> Yes.
+
+00:25:59.567 --> 00:26:03.167
+>> Right? So the affordability, the price
+
+00:26:03.167 --> 00:26:05.807
+of them are are so much cheaper. And
+
+00:26:05.807 --> 00:26:07.327
+sometimes people say like, oh, there's
+
+00:26:07.327 --> 00:26:09.927
+not as much money in open source, but
+
+00:26:09.927 --> 00:26:12.207
+it's actually a feature, not a bug. Like
+
+00:26:12.207 --> 00:26:16.007
+it's it's really what makes AI orders of
+
+00:26:16.007 --> 00:26:18.847
+magnitude more affordable. And
+
+00:26:18.847 --> 00:26:20.767
+obviously, it creates pressure for the
+
+00:26:20.767 --> 00:26:23.027
+frontier labs. Um, you know, we we
+
+00:26:23.027 --> 00:26:25.267
+sometimes in the in the industry, we we
+
+00:26:25.267 --> 00:26:28.947
+say that they actually fix their price
+
+00:26:28.947 --> 00:26:31.969
+based on open source. Meaning that the
+
+00:26:31.969 --> 00:26:33.689
+more you slow down open source,
+
+00:26:33.689 --> 00:26:34.329
+>> Uh, so yeah, explain.
+
+00:26:34.329 --> 00:26:37.009
+>> uh basically, you know, without open
+
+00:26:37.009 --> 00:26:39.569
+source, they almost have kind of like
+
+00:26:39.569 --> 00:26:43.409
+infinite pricing power, right? Um they
+
+00:26:43.409 --> 00:26:45.169
+they they could price There's so much
+
+00:26:45.169 --> 00:26:45.689
+demand
+
+00:26:45.689 --> 00:26:46.249
+>> Mhm. Yes.
+
+00:26:46.249 --> 00:26:48.529
+>> for tokens. There's so much demand for
+
+00:26:48.529 --> 00:26:50.649
+for intelligence that they could
+
+00:26:50.649 --> 00:26:54.489
+probably kind of like uh, you know, uh
+
+00:26:54.489 --> 00:26:57.709
+double the price of the of the token.
+
+00:26:57.709 --> 00:26:59.809
+Uh and without open source, they they
+
+00:26:59.809 --> 00:27:02.449
+would still find find buyers. But open
+
+00:27:02.449 --> 00:27:05.049
+source kind of like uh creates some sort
+
+00:27:05.049 --> 00:27:08.389
+of like a a counter counter offer.
+
+00:27:08.389 --> 00:27:10.149
+Um and so when they when they look at,
+
+00:27:10.149 --> 00:27:12.749
+you know, setting setting the price, uh
+
+00:27:12.749 --> 00:27:15.029
+we've we've seen uh a lot of examples
+
+00:27:15.029 --> 00:27:18.669
+where surprisingly, it's just, you know,
+
+00:27:18.669 --> 00:27:21.269
+it it it's aligned with uh with with the
+
+00:27:21.269 --> 00:27:23.669
+open source or a little bit higher.
+
+00:27:23.669 --> 00:27:25.869
+Um uh at least at the beginning when
+
+00:27:25.869 --> 00:27:28.069
+they don't, you know, care so much about
+
+00:27:28.069 --> 00:27:29.909
+their their margins. It has changed a
+
+00:27:29.909 --> 00:27:31.589
+little bit now because I feel like they
+
+00:27:31.589 --> 00:27:33.309
+care a little bit more about margins.
+
+00:27:33.309 --> 00:27:33.389
+But uh for
+
+00:27:33.389 --> 00:27:35.069
+>> Well, as a public company, they now have
+
+00:27:35.069 --> 00:27:36.509
+a spotlight, right? So they have to
+
+00:27:36.509 --> 00:27:37.469
+explain their margin.
+
+00:27:37.469 --> 00:27:38.109
+>> Yeah.
+
+00:27:38.109 --> 00:27:40.669
+Yeah. But the open source, you know,
+
+00:27:40.669 --> 00:27:44.709
+ecosystem is uh is a phenomenal, you
+
+00:27:44.709 --> 00:27:48.509
+know, driver uh for the prices to to go
+
+00:27:48.509 --> 00:27:51.049
+down. Uh and so whatever you do to slow
+
+00:27:51.049 --> 00:27:53.569
+down open source, I think you you you'll
+
+00:27:53.569 --> 00:27:56.329
+make uh AI more more expensive. That
+
+00:27:56.329 --> 00:27:57.889
+That's one argument you talked a little
+
+00:27:57.889 --> 00:27:59.529
+bit about, you know, Chinese open
+
+00:27:59.529 --> 00:28:00.209
+source.
+
+00:28:00.209 --> 00:28:00.729
+>> Hmm.
+
+00:28:00.729 --> 00:28:03.129
+>> Uh and it's easy to, you know, criticize
+
+00:28:03.129 --> 00:28:03.449
+it.
+
+00:28:03.449 --> 00:28:04.009
+>> Yes.
+
+00:28:04.009 --> 00:28:06.809
+>> But the reality is that uh, you know,
+
+00:28:06.809 --> 00:28:10.489
+because it's open source, uh because any
+
+00:28:10.489 --> 00:28:13.769
+small startup, small company, academia,
+
+00:28:13.769 --> 00:28:16.089
+nonprofit in the US can actually
+
+00:28:16.089 --> 00:28:17.889
+download the weights and run them
+
+00:28:17.889 --> 00:28:20.409
+themselves, not depending on China at a
+
+00:28:20.409 --> 00:28:22.209
+fraction of the cost.
+
+00:28:22.209 --> 00:28:25.289
+Uh it actually creates immense benefit
+
+00:28:25.289 --> 00:28:28.969
+for uh for America. Um and so that's I
+
+00:28:28.969 --> 00:28:30.889
+think something we need to to take into
+
+00:28:30.889 --> 00:28:32.769
+account especially when we think about,
+
+00:28:32.769 --> 00:28:35.390
+you know, this uh uh this this
+
+00:28:35.390 --> 00:28:37.190
+competition with China. Now people are
+
+00:28:37.190 --> 00:28:39.430
+calling it a race or even sometimes a
+
+00:28:39.430 --> 00:28:41.550
+war, uh which in my which is in my
+
+00:28:41.550 --> 00:28:43.270
+opinion quite quite a problem, but we
+
+00:28:43.270 --> 00:28:44.630
+have to take that into account when we
+
+00:28:44.630 --> 00:28:45.310
+think about it.
+
+00:28:45.310 --> 00:28:47.190
+>> Okay, so if we were to frame what's
+
+00:28:47.190 --> 00:28:50.670
+happening between the US and China here,
+
+00:28:50.670 --> 00:28:53.870
+um I think we would both agree we're in
+
+00:28:53.870 --> 00:28:56.710
+the AGI phase. We're not quite in the
+
+00:28:56.710 --> 00:28:59.430
+artificial super intelligence phase yet.
+
+00:28:59.430 --> 00:29:01.750
+We we are starting to see moments with
+
+00:29:01.750 --> 00:29:03.750
+math, I think, where you're saying, wow,
+
+00:29:03.750 --> 00:29:05.590
+that's pretty super that feels more
+
+00:29:05.590 --> 00:29:07.990
+super intelligent than, you know,
+
+00:29:07.990 --> 00:29:09.830
+general intelligent when it solves
+
+00:29:09.830 --> 00:29:11.990
+problems we haven't solved for 50 years.
+
+00:29:11.990 --> 00:29:14.190
+Put that aside. What how would you
+
+00:29:14.190 --> 00:29:15.950
+describe what's happening between the
+
+00:29:15.950 --> 00:29:18.870
+United States and China? And if China
+
+00:29:18.870 --> 00:29:22.110
+were to have the lead with frontier
+
+00:29:22.110 --> 00:29:25.430
+models, if they had Anthropic, OpenAI,
+
+00:29:25.430 --> 00:29:28.030
+uh you know, Gemini, if they had those,
+
+00:29:28.030 --> 00:29:30.790
+they could be using them uh you know,
+
+00:29:30.790 --> 00:29:32.710
+for cyber attacks against us and they
+
+00:29:32.710 --> 00:29:36.830
+might not have the same uh moral ethical
+
+00:29:36.830 --> 00:29:38.750
+standard about using them. So do you
+
+00:29:38.750 --> 00:29:40.710
+define it as a war? Do you define it as
+
+00:29:40.710 --> 00:29:42.910
+a healthy competition or do you think
+
+00:29:42.910 --> 00:29:46.150
+it's, you know, existential that we not
+
+00:29:46.150 --> 00:29:48.750
+beat them, but that we get there ahead
+
+00:29:48.750 --> 00:29:49.290
+of them?
+
+00:29:49.290 --> 00:29:52.250
+>> It's very important for for the US to to
+
+00:29:52.250 --> 00:29:54.610
+lead, right? And and I think everyone in
+
+00:29:54.610 --> 00:29:59.450
+the US uh is is pushing for that. But uh
+
+00:29:59.450 --> 00:30:03.410
+the reality is that we don't want it to
+
+00:30:03.410 --> 00:30:07.930
+become a war because, you know, AI is
+
+00:30:07.930 --> 00:30:10.290
+fundamentally very international. If you
+
+00:30:10.290 --> 00:30:12.690
+look at the supply chain, for example,
+
+00:30:12.690 --> 00:30:16.450
+of chips, you know, lithography is in uh
+
+00:30:16.450 --> 00:30:18.530
+the Netherlands. Obviously,
+
+00:30:18.530 --> 00:30:21.050
+manufacturing is a few miles away from
+
+00:30:21.050 --> 00:30:23.650
+from China, rare metals are are in
+
+00:30:23.650 --> 00:30:24.690
+China.
+
+00:30:24.690 --> 00:30:24.890
+>> Hm.
+
+00:30:24.890 --> 00:30:28.010
+>> Uh so we we we can't really afford to uh
+
+00:30:28.010 --> 00:30:30.570
+decouple. We can we can de-risk and I
+
+00:30:30.570 --> 00:30:32.370
+think we can promote American
+
+00:30:32.370 --> 00:30:35.250
+leadership. Uh but I I don't think
+
+00:30:35.250 --> 00:30:39.991
+anyone to gain um for like uh with with
+
+00:30:39.991 --> 00:30:43.072
+like uh a full on, you know, trade war
+
+00:30:43.072 --> 00:30:46.031
+or or worse. Uh and and again, I mean,
+
+00:30:46.031 --> 00:30:47.952
+I'm I'm not a policymaker, but you know,
+
+00:30:47.952 --> 00:30:50.712
+what we're seeing in the ground is that
+
+00:30:50.712 --> 00:30:53.871
+Chinese researchers are contributing
+
+00:30:53.871 --> 00:30:55.432
+tremendously
+
+00:30:55.432 --> 00:30:59.231
+to the fields uh uh by sharing their
+
+00:30:59.231 --> 00:31:02.031
+research and by sharing their models in
+
+00:31:02.031 --> 00:31:04.631
+open source, which tremendously benefits
+
+00:31:04.631 --> 00:31:05.791
+the US.
+
+00:31:05.791 --> 00:31:07.072
+Um, you know, and the question
+
+00:31:07.072 --> 00:31:09.271
+>> Are they making innovations right now
+
+00:31:09.271 --> 00:31:11.312
+that we're not making at the frontier
+
+00:31:11.312 --> 00:31:13.592
+labs and if you were to look at, you
+
+00:31:13.592 --> 00:31:15.952
+know, the last 10 truly innovative
+
+00:31:15.952 --> 00:31:18.552
+moments in the history of AI, how many
+
+00:31:18.552 --> 00:31:20.472
+would have come out of the US labs, the
+
+00:31:20.472 --> 00:31:22.832
+US companies versus the versus the open
+
+00:31:22.832 --> 00:31:24.072
+source projects?
+
+00:31:24.072 --> 00:31:26.031
+Cuz they could be open sourcing stuff
+
+00:31:26.031 --> 00:31:28.712
+that is of modest impact, yeah?
+
+00:31:28.712 --> 00:31:33.271
+>> No, they they kind of like uh uh share a
+
+00:31:33.271 --> 00:31:36.231
+lot of very impactful science. You can
+
+00:31:36.231 --> 00:31:40.631
+go to any science lab in the US uh that
+
+00:31:40.631 --> 00:31:42.671
+is, you know, you you go to Stanford,
+
+00:31:42.671 --> 00:31:45.671
+you go to Harvard, uh you're going to
+
+00:31:45.671 --> 00:31:49.231
+see them following Chinese research and
+
+00:31:49.231 --> 00:31:51.771
+using Chinese open source models. So,
+
+00:31:51.771 --> 00:31:53.251
+you know, there's something to say about
+
+00:31:53.251 --> 00:31:55.891
+it. Uh the the interesting thing is that
+
+00:31:55.891 --> 00:31:58.371
+we're getting some sort of uh American
+
+00:31:58.371 --> 00:32:00.932
+comeback. The US used to be the leader
+
+00:32:00.932 --> 00:32:02.511
+in open science.
+
+00:32:02.511 --> 00:32:04.092
+>> Yeah, who's the champion do you think
+
+00:32:04.092 --> 00:32:07.171
+right now in terms of open source and
+
+00:32:07.171 --> 00:32:09.052
+open science here in the US? Who who do
+
+00:32:09.052 --> 00:32:11.332
+you look at and go, okay, that's the one
+
+00:32:11.332 --> 00:32:13.052
+that's going to beat DeepSeek. That's
+
+00:32:13.052 --> 00:32:14.891
+going to be the one that beats GLM.
+
+00:32:14.891 --> 00:32:16.852
+>> It's a good question. I think we we're
+
+00:32:16.852 --> 00:32:19.452
+not there yet. We need kind of like more
+
+00:32:19.452 --> 00:32:22.692
+volume, more players, more intensity of
+
+00:32:22.692 --> 00:32:25.531
+of sharing uh to to get there. We need
+
+00:32:25.531 --> 00:32:28.411
+to get back to where open science and
+
+00:32:28.411 --> 00:32:30.812
+open source is the default and not the
+
+00:32:30.812 --> 00:32:33.092
+exception. That's what's happening in
+
+00:32:33.092 --> 00:32:35.332
+China. That's what used to happen in the
+
+00:32:35.332 --> 00:32:36.291
+US.
+
+00:32:36.291 --> 00:32:38.353
+Like 5, 6 years ago, it was like that in
+
+00:32:38.353 --> 00:32:41.073
+US. It's not like this anymore. But some
+
+00:32:41.073 --> 00:32:44.193
+organizations are doing tremendous work
+
+00:32:44.193 --> 00:32:47.553
+uh thinking machine uh not only on the,
+
+00:32:47.553 --> 00:32:50.153
+you know, open source based model
+
+00:32:50.153 --> 00:32:52.273
+sharing, but also on the post training
+
+00:32:52.273 --> 00:32:55.353
+side and helping company customize
+
+00:32:55.353 --> 00:32:58.513
+models to beat the frontier on their own
+
+00:32:58.513 --> 00:32:59.553
+use cases.
+
+00:32:59.553 --> 00:33:01.993
+And now you see like uh numerous numbers
+
+00:33:01.993 --> 00:33:03.993
+of companies beating the frontier for
+
+00:33:03.993 --> 00:33:07.873
+their use cases. Uh Cognition, Coinbase,
+
+00:33:07.873 --> 00:33:10.393
+Harvey, all these companies are using
+
+00:33:10.393 --> 00:33:13.313
+open source model, post training it on
+
+00:33:13.313 --> 00:33:15.833
+their use case and end up with a better
+
+00:33:15.833 --> 00:33:18.553
+model than the frontier APIs.
+
+00:33:18.553 --> 00:33:20.873
+>> So they get a better model. Yeah. You
+
+00:33:20.873 --> 00:33:22.393
+get a better model, but just to ask you
+
+00:33:22.393 --> 00:33:23.993
+one follow up there and double click on
+
+00:33:23.993 --> 00:33:24.113
+it.
+
+00:33:24.113 --> 00:33:24.713
+>> Yeah.
+
+00:33:24.713 --> 00:33:27.193
+>> Would you, if you were advising one of
+
+00:33:27.193 --> 00:33:28.553
+your friends let's say you were friends
+
+00:33:28.553 --> 00:33:30.113
+with Brian Armstrong at Coinbase (I
+
+00:33:30.113 --> 00:33:31.873
+don't know if you are, but let's say you
+
+00:33:31.873 --> 00:33:33.873
+were besties and you're out skiing,
+
+00:33:33.873 --> 00:33:35.033
+you're, you're, I don't know, walking
+
+00:33:35.033 --> 00:33:37.393
+your dogs )and he says, "Should I trust
+
+00:33:37.393 --> 00:33:40.233
+this frontier model and build on it or
+
+00:33:40.233 --> 00:33:43.113
+should I trust open source and not share
+
+00:33:43.113 --> 00:33:44.953
+with them my data?" Because there are a
+
+00:33:44.953 --> 00:33:48.713
+list of companies, Figma, Perser, who
+
+00:33:48.713 --> 00:33:52.713
+felt that they were stabbed in the back
+
+00:33:52.713 --> 00:33:55.553
+by Anthropic specifically, that they
+
+00:33:55.553 --> 00:33:57.993
+were customers and then they released
+
+00:33:57.993 --> 00:34:00.113
+competing products. Now you have
+
+00:34:00.113 --> 00:34:02.193
+Anthropic releasing a Microsoft Word
+
+00:34:02.193 --> 00:34:04.473
+competitor, a Zoom competitor, a Notion
+
+00:34:04.473 --> 00:34:06.393
+competitor, you know, a spreadsheet
+
+00:34:06.393 --> 00:34:07.833
+competitor. I mean, they're they have
+
+00:34:07.833 --> 00:34:09.633
+not found a product category where they
+
+00:34:09.633 --> 00:34:12.073
+don't feel the need to release a killer
+
+00:34:12.073 --> 00:34:12.952
+in it.
+
+00:34:12.952 --> 00:34:15.193
+So what would your advice be to that,
+
+00:34:15.193 --> 00:34:17.273
+you know, Brian Armstrong, just in terms
+
+00:34:17.273 --> 00:34:19.833
+of sovereignty and in terms of trusting
+
+00:34:19.833 --> 00:34:21.232
+Anthropic, do you think they should
+
+00:34:21.232 --> 00:34:23.873
+trust Anthropic with their data and give
+
+00:34:23.873 --> 00:34:24.873
+them more money?
+
+00:34:24.873 --> 00:34:26.153
+>> No, they should be the way of open
+
+00:34:26.153 --> 00:34:29.353
+source. Not to uh I think uh Carp said
+
+00:34:29.353 --> 00:34:31.873
+uh, you know, not to lose their alpha,
+
+00:34:31.873 --> 00:34:33.992
+right? Like to be able to to stay in
+
+00:34:33.992 --> 00:34:35.992
+control. They can they can use both,
+
+00:34:35.992 --> 00:34:37.593
+right? It doesn't mean that they have to
+
+00:34:37.593 --> 00:34:39.712
+give up completely on using frontier
+
+00:34:39.712 --> 00:34:41.854
+APIs, you know, there are some some
+
+00:34:41.854 --> 00:34:43.894
+cases that they can still use frontier
+
+00:34:43.894 --> 00:34:47.733
+APIs. But at the same time, they need as
+
+00:34:47.733 --> 00:34:50.894
+an organization to learn how to build AI
+
+00:34:50.894 --> 00:34:53.054
+themselves, to kind of like
+
+00:34:53.054 --> 00:34:56.374
+differentiate themselves, to gain some
+
+00:34:56.374 --> 00:34:59.414
+control and ownership on their own
+
+00:34:59.414 --> 00:35:00.714
+technology.
+
+00:35:00.714 --> 00:35:03.254
+It's like basically uh, you know, 15
+
+00:35:03.254 --> 00:35:05.254
+years ago, if you would have asked
+
+00:35:05.254 --> 00:35:07.854
+companies like, do you have to, you
+
+00:35:07.854 --> 00:35:11.034
+know, write software yourself? You know?
+
+00:35:11.034 --> 00:35:12.954
+Obviously you have to, you know, and
+
+00:35:12.954 --> 00:35:14.874
+even if it's costly at the beginning,
+
+00:35:14.874 --> 00:35:17.514
+even if you have to hire software
+
+00:35:17.514 --> 00:35:20.034
+engineers, even if you have to evolve
+
+00:35:20.034 --> 00:35:22.754
+the way you do things, uh at the end of
+
+00:35:22.754 --> 00:35:25.034
+the day, the companies that learn how to
+
+00:35:25.034 --> 00:35:27.954
+do software themselves uh ended up being
+
+00:35:27.954 --> 00:35:29.194
+the winners.
+
+00:35:29.194 --> 00:35:30.714
+Uh it's going to be the same thing in my
+
+00:35:30.714 --> 00:35:32.634
+opinion for AI. The companies that are
+
+00:35:32.634 --> 00:35:35.074
+learning to build AI themselves rather
+
+00:35:35.074 --> 00:35:37.954
+than renting it from a frontier uh AI
+
+00:35:37.954 --> 00:35:41.114
+technology um are are going to be better
+
+00:35:41.114 --> 00:35:43.674
+off and are going to be able to uh build
+
+00:35:43.674 --> 00:35:45.234
+that differentiated value.
+
+00:35:45.234 --> 00:35:48.674
+>> Now, you make money through being the
+
+00:35:48.674 --> 00:35:51.754
+sort of hub of all the models, but you
+
+00:35:51.754 --> 00:35:53.714
+also provide inference, storage,
+
+00:35:53.714 --> 00:35:55.394
+training data. Yeah, is that where the
+
+00:35:55.394 --> 00:35:57.094
+real money is for Hugging Face? How do
+
+00:35:57.094 --> 00:35:59.214
+you make money? Where does 90% of the
+
+00:35:59.214 --> 00:36:00.614
+dollars come from?
+
+00:36:00.614 --> 00:36:02.814
+>> Yeah. So we built kind of like a
+
+00:36:02.814 --> 00:36:05.374
+straightforward freemium model where
+
+00:36:05.374 --> 00:36:07.334
+like as as I mentioned, we have 20
+
+00:36:07.334 --> 00:36:09.454
+million uh AI builders using the
+
+00:36:09.454 --> 00:36:10.514
+platform.
+
+00:36:10.514 --> 00:36:13.454
+The vast majority is not paying. Um so
+
+00:36:13.454 --> 00:36:14.974
+97%
+
+00:36:14.974 --> 00:36:18.294
+of our users are not paying. And then 3%
+
+00:36:18.294 --> 00:36:21.254
+of the users uh and the companies using
+
+00:36:21.254 --> 00:36:23.654
+it uh are paying especially when they're
+
+00:36:23.654 --> 00:36:26.694
+using enterprise features, when they're
+
+00:36:26.694 --> 00:36:28.934
+using a lot of storage, meaning that
+
+00:36:28.934 --> 00:36:30.774
+they they have a lot of models, a lot of
+
+00:36:30.774 --> 00:36:31.914
+data sets.
+
+00:36:31.914 --> 00:36:33.734
+Uh they start paying and the idea is
+
+00:36:33.734 --> 00:36:36.334
+that, you know, this paying paid part is
+
+00:36:36.334 --> 00:36:38.534
+funding kind of like all the free free
+
+00:36:38.534 --> 00:36:41.574
+part so that it it kind of like uh fuels
+
+00:36:41.574 --> 00:36:43.194
+the the growth of the usage.
+
+00:36:43.194 --> 00:36:44.336
+>> The flywheel there.
+
+00:36:44.336 --> 00:36:45.576
+>> So you sell the company,
+
+00:36:45.576 --> 00:36:47.656
+congratulations. I assume you weren't a
+
+00:36:47.656 --> 00:36:49.456
+billionaire before this and hadn't sold
+
+00:36:49.456 --> 00:36:50.895
+the company for a billion dollars
+
+00:36:50.895 --> 00:36:52.696
+before, Hugging Face, yes?
+
+00:36:52.696 --> 00:36:53.416
+>> No.
+
+00:36:53.416 --> 00:36:55.855
+>> No. So you had a decent amount at risk
+
+00:36:55.855 --> 00:36:59.095
+here. And then you wake up uh a couple
+
+00:36:59.095 --> 00:37:01.176
+of months ago and you find out and you
+
+00:37:01.176 --> 00:37:03.496
+see some headline, Jensen is involved
+
+00:37:03.496 --> 00:37:05.416
+with the Chinese spy and has had this
+
+00:37:05.416 --> 00:37:07.895
+now confirmed affair. What are you
+
+00:37:07.895 --> 00:37:09.456
+thinking when you find that out? Like,
+
+00:37:09.456 --> 00:37:11.296
+oh my god, this is the guy who bought
+
+00:37:11.296 --> 00:37:13.135
+your company and you're still in the
+
+00:37:13.135 --> 00:37:15.016
+middle of closing this deal. And then
+
+00:37:15.016 --> 00:37:16.696
+you decided to come out in support of
+
+00:37:16.696 --> 00:37:20.135
+him at a time I think before he even got
+
+00:37:20.135 --> 00:37:22.095
+back in the seat. So take me through the
+
+00:37:22.095 --> 00:37:25.456
+chaotic 60 days here and when you found
+
+00:37:25.456 --> 00:37:27.536
+out and then how you made this decision
+
+00:37:27.536 --> 00:37:28.736
+that you were going to go out there and
+
+00:37:28.736 --> 00:37:31.256
+publicly defend him and defend the
+
+00:37:31.256 --> 00:37:32.716
+acquisition here.
+
+00:37:32.716 --> 00:37:34.456
+>> Yeah, so I mean, first, we've been in AI
+
+00:37:34.456 --> 00:37:37.416
+for for 10 years, so we kind of like got
+
+00:37:37.416 --> 00:37:40.135
+a little bit uh used to uh, you know,
+
+00:37:40.135 --> 00:37:42.696
+crazy things happening all the time. And
+
+00:37:42.696 --> 00:37:45.256
+and remember we had the cyber attack
+
+00:37:45.256 --> 00:37:48.336
+just uh two months before and then then
+
+00:37:48.336 --> 00:37:51.336
+the acquisition. So fortunately, we
+
+00:37:51.336 --> 00:37:53.736
+we're quite used to kind of like crazy
+
+00:37:53.736 --> 00:37:57.576
+things happening. Um and uh and and you
+
+00:37:57.576 --> 00:37:59.895
+know, we've been really reassured by,
+
+00:37:59.895 --> 00:38:02.895
+you know, all the leadership of Nvidia.
+
+00:38:02.895 --> 00:38:05.976
+Uh, even when Jensen was was gone, uh
+
+00:38:05.976 --> 00:38:09.176
+you know, they uh reached out to us and,
+
+00:38:09.176 --> 00:38:12.615
+you know, uh shared with us how they
+
+00:38:12.615 --> 00:38:16.375
+were all in on, you know, open source AI
+
+00:38:16.375 --> 00:38:19.576
+uh and, you know, that uh they were all
+
+00:38:19.576 --> 00:38:21.976
+in on on the acquisition of of Hugging
+
+00:38:21.976 --> 00:38:22.855
+Face.
+
+00:38:22.855 --> 00:38:25.416
+Um so there wasn't any kind of like uh
+
+00:38:25.416 --> 00:38:28.696
+stress uh on on that topic. You know, I
+
+00:38:28.696 --> 00:38:31.176
+I know a lot of people got introduced to
+
+00:38:31.176 --> 00:38:33.895
+Nvidia during this tough time, and I
+
+00:38:33.895 --> 00:38:36.296
+think it gave them the wrong impression
+
+00:38:36.296 --> 00:38:37.796
+of the company.
+
+00:38:37.796 --> 00:38:40.316
+The reality is for us who've been in AI
+
+00:38:40.316 --> 00:38:42.996
+for 10 years, we've seen how amazing a
+
+00:38:42.996 --> 00:38:45.316
+company it is. You know, how they
+
+00:38:45.316 --> 00:38:47.077
+started the AI
+
+00:38:47.077 --> 00:38:50.597
+how they created the American leadership
+
+00:38:50.597 --> 00:38:53.317
+in AI and in chips, right? People
+
+00:38:53.317 --> 00:38:56.397
+sometimes forget that 72 to 78%,
+
+00:38:56.397 --> 00:38:58.357
+depending on the estimates, of the
+
+00:38:58.357 --> 00:39:03.517
+worldwide AI compute is in the US.
+
+00:39:03.517 --> 00:39:05.717
+Um and that's not, you know, by chance.
+
+00:39:05.717 --> 00:39:07.717
+That's that's not really kind of like uh
+
+00:39:07.717 --> 00:39:09.357
+what you would have expected. You You
+
+00:39:09.357 --> 00:39:11.517
+could have expect expected China to
+
+00:39:11.517 --> 00:39:13.077
+dominate this market, even the nature.
+
+00:39:13.077 --> 00:39:15.157
+>> They dominate manufacturing. It would
+
+00:39:15.157 --> 00:39:16.757
+make actually in some ways more sense
+
+00:39:16.757 --> 00:39:18.357
+for them to dominate, yeah.
+
+00:39:18.357 --> 00:39:20.757
+>> Yeah. Yeah. But but thanks to the Nvidia
+
+00:39:20.757 --> 00:39:23.957
+leadership, uh it it kind of like uh
+
+00:39:23.957 --> 00:39:27.797
+allowed the US to uh to to dominate uh
+
+00:39:27.797 --> 00:39:30.957
+this topic and and dominate uh AI in in
+
+00:39:30.957 --> 00:39:32.177
+general.
+
+00:39:32.177 --> 00:39:34.977
+Um and it's it's an amazingly innovative
+
+00:39:34.977 --> 00:39:36.897
+company. If you look at what what they
+
+00:39:36.897 --> 00:39:39.097
+create, the the latest thing that was
+
+00:39:39.097 --> 00:39:41.617
+I'm super excited about are are these uh
+
+00:39:41.617 --> 00:39:44.257
+uh DGX Pod. I don't know if you've seen
+
+00:39:44.257 --> 00:39:45.937
+it. It's it's it's some sort of like a
+
+00:39:45.937 --> 00:39:47.217
+container
+
+00:39:47.217 --> 00:39:47.377
+>> Ah.
+
+00:39:47.377 --> 00:39:49.737
+>> uh with with tons of GPUs and and
+
+00:39:49.737 --> 00:39:51.737
+basically you you plug
+
+00:39:51.737 --> 00:39:54.097
+you plug the electricity and and you get
+
+00:39:54.097 --> 00:39:56.137
+your AI factory uh ready ready to go.
+
+00:39:56.137 --> 00:39:58.377
+>> In your house, in your server closet
+
+00:39:58.377 --> 00:40:00.777
+with your next to your Sonos and your
+
+00:40:00.777 --> 00:40:02.577
+Control4, you can just start stacking
+
+00:40:02.577 --> 00:40:05.217
+these. And just to wrap up the crisis,
+
+00:40:05.217 --> 00:40:07.257
+you find out then he's coming back. So
+
+00:40:07.257 --> 00:40:08.617
+where are you when you find out he's
+
+00:40:08.617 --> 00:40:10.817
+coming back? And then you did decide,
+
+00:40:10.817 --> 00:40:12.697
+and I noticed it because there were a
+
+00:40:12.697 --> 00:40:15.097
+couple of us who came to his defense. I
+
+00:40:15.097 --> 00:40:16.537
+was very public about coming to his
+
+00:40:16.537 --> 00:40:18.657
+defense, thinking he's one of one. And
+
+00:40:18.657 --> 00:40:19.697
+I, you know, I don't think you would
+
+00:40:19.697 --> 00:40:22.617
+ever do anything traitorous. You saw a
+
+00:40:22.617 --> 00:40:24.137
+number of other people come to his
+
+00:40:24.137 --> 00:40:25.457
+defense. You also decided to go out
+
+00:40:25.457 --> 00:40:26.537
+there. I mean, you have 12 billion
+
+00:40:26.537 --> 00:40:28.937
+reasons to, uh I guess a cynic would
+
+00:40:28.937 --> 00:40:30.577
+say, but you also are putting your
+
+00:40:30.577 --> 00:40:32.657
+reputation on the line here. So take me
+
+00:40:32.657 --> 00:40:34.857
+to him coming back and what the last
+
+00:40:34.857 --> 00:40:36.537
+couple of weeks have been like. When did
+
+00:40:36.537 --> 00:40:38.457
+you first talk to him when he came back?
+
+00:40:38.457 --> 00:40:39.817
+And what's the plan now? Cuz you're a
+
+00:40:39.817 --> 00:40:41.577
+top lieutenant, you're a top piece of
+
+00:40:41.577 --> 00:40:43.977
+the puzzle for Nvidia going forward.
+
+00:40:43.977 --> 00:40:45.897
+What's the plan here going forward?
+
+00:40:45.897 --> 00:40:49.097
+>> We we saw him uh coming back actually uh
+
+00:40:49.097 --> 00:40:52.978
+physically. uh it was the day after uh
+
+00:40:52.978 --> 00:40:55.658
+one of his hearings when he he came to
+
+00:40:55.658 --> 00:40:57.218
+GTCDC
+
+00:40:57.218 --> 00:40:59.818
+uh to the panel where where I was at.
+
+00:40:59.818 --> 00:41:00.371
+And it was
+
+00:41:00.371 --> 00:41:02.374
+>> All right, you were on stage for that.
+
+00:41:02.374 --> 00:41:04.238
+Yes, he gave you a big uh handshake,
+
+00:41:04.238 --> 00:41:04.515
+yeah.
+
+00:41:04.515 --> 00:41:06.518
+>> Yes, I was on stage for that. And and he
+
+00:41:06.518 --> 00:41:08.521
+came and you know what what I saw and
+
+00:41:08.521 --> 00:41:10.385
+what what it showed, I think is, you
+
+00:41:10.385 --> 00:41:12.319
+know, how much of a builder he is, you
+
+00:41:12.319 --> 00:41:14.460
+know, like uh even even after I think it
+
+00:41:14.460 --> 00:41:16.658
+was 15 hours of like hearings,
+
+00:41:16.658 --> 00:41:16.898
+>> Yeah.
+
+00:41:16.898 --> 00:41:19.978
+>> uh the next day, you know, most people
+
+00:41:19.978 --> 00:41:22.098
+uh you know, wouldn't do that, but he he
+
+00:41:22.098 --> 00:41:24.258
+took the time to go to, you know, the
+
+00:41:24.258 --> 00:41:26.898
+builder conference to to GTC. And I
+
+00:41:26.898 --> 00:41:28.978
+think that shows how much uh how much of
+
+00:41:28.978 --> 00:41:31.058
+a of a builder he is. And you know,
+
+00:41:31.058 --> 00:41:33.578
+since he got back, I think uh, everyone
+
+00:41:33.578 --> 00:41:35.858
+us, included are are just excited to,
+
+00:41:35.858 --> 00:41:38.218
+uh, you know, get back to work, get back
+
+00:41:38.218 --> 00:41:40.258
+to, you know, what what we know what to
+
+00:41:40.258 --> 00:41:43.538
+do to to do, meaning, you know, building
+
+00:41:43.538 --> 00:41:45.738
+technology, advancing technology, making
+
+00:41:45.738 --> 00:41:47.978
+it safer, making it kind of like more
+
+00:41:47.978 --> 00:41:49.338
+more distributed.
+
+00:41:49.338 --> 00:41:50.898
+I think that's that's what uh everyone
+
+00:41:50.898 --> 00:41:51.938
+excited is excited about now.
+
+00:41:51.938 --> 00:41:53.058
+>> All right. Well, I don't want to I don't
+
+00:41:53.058 --> 00:41:54.458
+want to leave without talking about
+
+00:41:54.458 --> 00:41:57.458
+physical robotics. 10 years building,
+
+00:41:57.458 --> 00:42:00.058
+you know, software and LLMs, but right
+
+00:42:00.058 --> 00:42:02.458
+above your right shoulder there is the
+
+00:42:02.458 --> 00:42:04.578
+MicroDuck. You bought this company that
+
+00:42:04.578 --> 00:42:07.618
+was making these little robots for kids
+
+00:42:07.618 --> 00:42:10.578
+to kind of play with, it seemed. And now
+
+00:42:10.578 --> 00:42:12.698
+that's the more polished version. Are
+
+00:42:12.698 --> 00:42:15.118
+you going to be in the toy business? I
+
+00:42:15.118 --> 00:42:16.478
+see it moving around. I don't know what
+
+00:42:16.478 --> 00:42:18.998
+his name is or their name is. Or is
+
+00:42:18.998 --> 00:42:21.118
+there something bigger at play as as the
+
+00:42:21.118 --> 00:42:22.958
+audience might suspect? Is this a side
+
+00:42:22.958 --> 00:42:24.718
+quest or a real business is what
+
+00:42:24.718 --> 00:42:25.618
+everybody wants to know.
+
+00:42:25.618 --> 00:42:27.798
+>> No, it's it's uh it it's quite uh an
+
+00:42:27.798 --> 00:42:31.078
+important uh you know, endeavor for us.
+
+00:42:31.078 --> 00:42:33.678
+Um the interesting data point is that
+
+00:42:33.678 --> 00:42:36.598
+robotics data sets are the second most
+
+00:42:36.598 --> 00:42:38.718
+popular data sets on Hugging Face now.
+
+00:42:38.718 --> 00:42:39.718
+>> Hmm.
+
+00:42:39.718 --> 00:42:42.798
+>> Uh so we're really seeing an explosion
+
+00:42:42.798 --> 00:42:46.478
+in terms of usage uh for robotics AI.
+
+00:42:46.478 --> 00:42:46.798
+>> Really?
+
+00:42:46.798 --> 00:42:49.118
+>> Yeah. Uh obviously the real world is
+
+00:42:49.118 --> 00:42:51.958
+kind of like the next frontier for AI.
+
+00:42:51.958 --> 00:42:55.240
+So starting to see uh builders using So
+
+00:42:55.240 --> 00:42:58.240
+I have like uh Richie Mini here, which
+
+00:42:58.240 --> 00:43:01.240
+is like a which is like a $500 desktop
+
+00:43:01.240 --> 00:43:02.920
+robot that's not moving.
+
+00:43:02.920 --> 00:43:04.840
+And then MicroDoc that is like an
+
+00:43:04.840 --> 00:43:06.960
+autonomous robot that can walk around
+
+00:43:06.960 --> 00:43:08.800
+your your house or your office. That's
+
+00:43:08.800 --> 00:43:11.600
+also $500. It's like the the first
+
+00:43:11.600 --> 00:43:14.800
+affordable uh real AI robots that you
+
+00:43:14.800 --> 00:43:17.000
+can train uh reinforcement learning
+
+00:43:17.000 --> 00:43:18.120
+models on.
+
+00:43:18.120 --> 00:43:20.040
+And we're seeing uh people doing very
+
+00:43:20.040 --> 00:43:21.560
+serious work on it.
+
+00:43:21.560 --> 00:43:22.000
+>> Hm.
+
+00:43:22.000 --> 00:43:24.200
+>> Uh you know, building world models,
+
+00:43:24.200 --> 00:43:27.200
+validating world models, gathering data
+
+00:43:27.200 --> 00:43:29.260
+sets thanks thanks to it.
+
+00:43:29.260 --> 00:43:31.060
+So obviously, you know, it looks like a
+
+00:43:31.060 --> 00:43:34.380
+toy. Uh it's cute to look at uh and I
+
+00:43:34.380 --> 00:43:36.300
+think that's part of the appeal. I have
+
+00:43:36.300 --> 00:43:37.980
+uh as I was telling you, I have two two
+
+00:43:37.980 --> 00:43:39.780
+baby girls. So just seeing them like
+
+00:43:39.780 --> 00:43:42.520
+crawling around MicroDoc
+
+00:43:42.520 --> 00:43:44.062
+is is kind of like a a better vision
+
+00:43:44.062 --> 00:43:45.769
+than uh you know, some of the dystopian
+
+00:43:45.769 --> 00:43:46.540
+humanoid robots.
+
+00:43:46.540 --> 00:43:48.027
+>> Yeah, the Terminator. Stepping on
+
+00:43:48.027 --> 00:43:49.734
+people's skulls and crushing them, yes.
+
+00:43:49.734 --> 00:43:52.120
+>> Exactly.
+
+00:43:52.620 --> 00:43:54.980
+Yeah. But uh AI builders are doing uh
+
+00:43:54.980 --> 00:43:58.140
+serious work on it. We we sold um almost
+
+00:43:58.140 --> 00:44:00.500
+50,000 of them this year. So it's
+
+00:44:00.500 --> 00:44:00.700
+probably
+
+00:44:00.700 --> 00:44:02.900
+>> 50,000 of them. Wow, that's quite a side
+
+00:44:02.900 --> 00:44:03.180
+hustle.
+
+00:44:03.180 --> 00:44:04.347
+>> It's probably like the most most popular
+
+00:44:04.347 --> 00:44:04.513
+robot.
+
+00:44:04.513 --> 00:44:06.740
+>> $25 million worth.
+
+00:44:06.740 --> 00:44:08.580
+>> It's probably the most popular robot of
+
+00:44:08.580 --> 00:44:10.700
+the year. Uh so
+
+00:44:10.700 --> 00:44:11.220
+>> Unbelievable.
+
+00:44:11.220 --> 00:44:13.260
+>> Yeah, it's it's quite fun to see and uh
+
+00:44:13.260 --> 00:44:15.320
+you know, we'll we'll keep going. We
+
+00:44:15.320 --> 00:44:18.520
+have a lot of uh other things for for
+
+00:44:18.520 --> 00:44:20.758
+next year uh and and we'll keep pushing
+
+00:44:20.758 --> 00:44:20.830
+that.
+
+00:44:20.830 --> 00:44:22.400
+>> These world models are getting quite
+
+00:44:22.400 --> 00:44:23.820
+good, yes, right now?
+
+00:44:23.820 --> 00:44:26.960
+>> Yep. The interesting story is that we've
+
+00:44:26.960 --> 00:44:29.960
+had the design of the MicroDoc
+
+00:44:29.960 --> 00:44:33.320
+for uh around three years. But the
+
+00:44:33.320 --> 00:44:36.880
+problem is that AI wasn't good enough
+
+00:44:36.880 --> 00:44:40.000
+for it to get back up each time it would
+
+00:44:40.000 --> 00:44:42.440
+fall on any surface. You know, you you
+
+00:44:42.440 --> 00:44:45.480
+have slopes behind you, but obviously we
+
+00:44:45.480 --> 00:44:48.120
+have carpets. You have like stairs. You
+
+00:44:48.120 --> 00:44:50.080
+have like different surfaces.
+
+00:44:50.080 --> 00:44:50.520
+>> Yeah. Stairs, yeah.
+
+00:44:50.520 --> 00:44:52.360
+>> And so before the beginning of this
+
+00:44:52.360 --> 00:44:55.201
+year, AI wasn't good enough for the
+
+00:44:55.201 --> 00:44:58.321
+robot to be able to get back up in any
+
+00:44:58.321 --> 00:45:01.401
+uh context. Uh and it reached this
+
+00:45:01.401 --> 00:45:04.121
+threshold uh early this year.
+
+00:45:04.121 --> 00:45:05.721
+And so we were like, okay, now that it
+
+00:45:05.721 --> 00:45:06.841
+can get back up,
+
+00:45:06.841 --> 00:45:07.241
+>> Mm.
+
+00:45:07.241 --> 00:45:08.521
+>> we're going to sell it.
+
+00:45:08.521 --> 00:45:08.881
+>> Love it.
+
+00:45:08.881 --> 00:45:10.561
+>> And uh and that's when we decided.
+
+00:45:10.561 --> 00:45:13.041
+>> The world model seemed to be advancing
+
+00:45:13.041 --> 00:45:15.601
+at quite a pace since Waymo and, you
+
+00:45:15.601 --> 00:45:17.321
+know, Tesla and all the work they put
+
+00:45:17.321 --> 00:45:19.641
+into FSD. I saw, you must have seen
+
+00:45:19.641 --> 00:45:23.001
+Rivian launch their P2P. And people are
+
+00:45:23.001 --> 00:45:24.721
+like, they've been at it for one year,
+
+00:45:24.721 --> 00:45:28.001
+not 10 or 15 and, you know, it's been 20
+
+00:45:28.001 --> 00:45:30.941
+years since the uh DARPA challenges.
+
+00:45:30.941 --> 00:45:32.301
+Now it feels like, oh my god,
+
+00:45:32.301 --> 00:45:33.981
+everybody's going to solve self-driving
+
+00:45:33.981 --> 00:45:35.261
+this year. It's going to be totally
+
+00:45:35.261 --> 00:45:37.541
+commoditized. In fact, Nvidia has their
+
+00:45:37.541 --> 00:45:39.661
+own stack and I think they're working
+
+00:45:39.661 --> 00:45:42.621
+with Mercedes-Benz and Daimler.
+
+00:45:42.621 --> 00:45:44.541
+I feel like self-driving is one of these
+
+00:45:44.541 --> 00:45:46.661
+things that's going to go from being
+
+00:45:46.661 --> 00:45:48.861
+like incredibly hard to, I don't want to
+
+00:45:48.861 --> 00:45:52.141
+say easy, but solved. What do you think?
+
+00:45:52.141 --> 00:45:53.421
+>> Yeah, I mean, we're at the end of the
+
+00:45:53.421 --> 00:45:55.421
+year, so maybe we can do predictions for
+
+00:45:55.421 --> 00:45:58.621
+for next year. Uh AI for robotics, I
+
+00:45:58.621 --> 00:46:01.901
+think is going to be a a banger uh next
+
+00:46:01.901 --> 00:46:03.621
+year and and you're going to start to be
+
+00:46:03.621 --> 00:46:06.381
+able to do things that you you you never
+
+00:46:06.381 --> 00:46:08.381
+thought you would be able to do in such
+
+00:46:08.381 --> 00:46:09.841
+a short period of time.
+
+00:46:09.841 --> 00:46:12.201
+By the way, the the doomers are going to
+
+00:46:12.201 --> 00:46:14.241
+start using that: maybe when when people
+
+00:46:14.241 --> 00:46:17.761
+are not scared enough anymore about RSI,
+
+00:46:17.761 --> 00:46:19.601
+it's going to be more like the Robocop
+
+00:46:19.601 --> 00:46:21.161
+scare, and people are going to be like,
+
+00:46:21.161 --> 00:46:24.201
+"It's time for, you know, uh, military
+
+00:46:24.201 --> 00:46:26.321
+robots, and that's too scary, and we
+
+00:46:26.321 --> 00:46:28.641
+need regulation, and and all that."
+
+00:46:28.641 --> 00:46:31.481
+And second prediction, uh AI for science
+
+00:46:31.481 --> 00:46:34.561
+next year is going to go crazy. Uh the
+
+00:46:34.561 --> 00:46:36.361
+science data sets on hugging face have
+
+00:46:36.361 --> 00:46:39.521
+been multiplied by five in in one year.
+
+00:46:39.521 --> 00:46:40.041
+>> Wow.
+
+00:46:40.041 --> 00:46:42.201
+>> Uh and so I think AI for biology,
+
+00:46:42.201 --> 00:46:46.041
+chemistry, uh you know, material science
+
+00:46:46.041 --> 00:46:48.201
+uh is going to explode next year.
+
+00:46:48.201 --> 00:46:50.201
+>> And they're going to be able to put out
+
+00:46:50.201 --> 00:46:52.581
+so much open source data.
+
+00:46:52.581 --> 00:46:54.181
+A lot of the science out there is
+
+00:46:54.181 --> 00:46:56.141
+supposed to be open, but it's locked up
+
+00:46:56.141 --> 00:46:58.722
+in little fiefdoms. that gets released
+
+00:46:58.722 --> 00:47:00.602
+into it, who knows what kind of problems
+
+00:47:00.602 --> 00:47:01.642
+we're going to solve. What is your
+
+00:47:01.642 --> 00:47:03.602
+what's your take on Apple? John Ternus
+
+00:47:03.602 --> 00:47:05.962
+is in charge now. A lot of people, it's
+
+00:47:05.962 --> 00:47:08.642
+their choice for running local models. I
+
+00:47:08.642 --> 00:47:10.802
+just bought a Mac Studio with 256 gig.
+
+00:47:10.802 --> 00:47:11.882
+It's the first time I've bought a
+
+00:47:11.882 --> 00:47:14.802
+computer over $5,000 in decades. But I
+
+00:47:14.802 --> 00:47:17.362
+bought a $12,000 computer specifically
+
+00:47:17.362 --> 00:47:19.083
+so I could run Thinking Machines, you
+
+00:47:19.083 --> 00:47:21.822
+know, latest Inkling and stuff locally.
+
+00:47:21.822 --> 00:47:23.642
+What do you think Apple's going to do?
+
+00:47:23.642 --> 00:47:26.083
+Siri's terrible. It's never been good,
+
+00:47:26.083 --> 00:47:27.482
+but they're saying it's going to get
+
+00:47:27.482 --> 00:47:29.522
+better. It should have been better. What
+
+00:47:29.522 --> 00:47:31.042
+position is Apple in and what's your
+
+00:47:31.042 --> 00:47:32.502
+best advice for John Ternus? Have you
+
+00:47:32.502 --> 00:47:34.062
+ever spoken to him?
+
+00:47:34.062 --> 00:47:36.542
+>> Not to him directly, but uh earlier this
+
+00:47:36.542 --> 00:47:39.382
+year, they they told us that uh this
+
+00:47:39.382 --> 00:47:43.142
+year was the first time that they saw AI
+
+00:47:43.142 --> 00:47:45.522
+really moving their sales.
+
+00:47:45.522 --> 00:47:47.102
+Uh which is quite quite incredible,
+
+00:47:47.102 --> 00:47:48.302
+right? Because they're more of a
+
+00:47:48.302 --> 00:47:51.302
+consumer company. So like to think that
+
+00:47:51.302 --> 00:47:55.022
+people buying things to run AI locally
+
+00:47:55.022 --> 00:47:57.702
+move their cells uh of of a large
+
+00:47:57.702 --> 00:47:58.182
+company like like Apple.
+
+00:47:58.182 --> 00:47:59.862
+>> Yeah. That was the iPod moment, right?
+
+00:47:59.862 --> 00:48:02.102
+They sold out every Mac Mini and then
+
+00:48:02.102 --> 00:48:04.102
+when the Studio came, Mac Studio came
+
+00:48:04.102 --> 00:48:05.942
+out, that was the next one to drop.
+
+00:48:05.942 --> 00:48:06.942
+People said that. Yeah, that's
+
+00:48:06.942 --> 00:48:07.622
+interesting.
+
+00:48:07.622 --> 00:48:09.422
+>> Yeah. So I think it it was some sort of
+
+00:48:09.422 --> 00:48:12.262
+a realization for for them and they
+
+00:48:12.262 --> 00:48:15.542
+could absolutely become the kings of
+
+00:48:15.542 --> 00:48:17.742
+local AI. They have, you know,
+
+00:48:17.742 --> 00:48:21.862
+everything uh they need to really be
+
+00:48:21.862 --> 00:48:23.742
+killing it there.
+
+00:48:23.742 --> 00:48:27.262
+Uh so pioneering kind of like uh smaller
+
+00:48:27.262 --> 00:48:29.583
+local models you can run on your on your
+
+00:48:29.583 --> 00:48:32.822
+Mac, on your iPhone, not only for for
+
+00:48:32.822 --> 00:48:35.502
+assistance, but uh you know, for video,
+
+00:48:35.502 --> 00:48:37.062
+image, audio.
+
+00:48:37.062 --> 00:48:39.382
+We have this um this library called the
+
+00:48:39.382 --> 00:48:41.583
+llama CPP, which is the most popular
+
+00:48:41.583 --> 00:48:44.382
+open source library for local AI. Uh and
+
+00:48:44.382 --> 00:48:47.942
+the usage on uh Apple devices is is
+
+00:48:47.942 --> 00:48:49.202
+insane.
+
+00:48:49.202 --> 00:48:51.002
+>> Specifically on phones? Is it for
+
+00:48:51.002 --> 00:48:51.762
+phones?
+
+00:48:51.762 --> 00:48:53.562
+>> Phone for the Mac. Uh yeah.
+
+00:48:53.562 --> 00:48:55.682
+>> I mean, that would reset the entire If
+
+00:48:55.682 --> 00:49:00.244
+local models start to work on your phone
+
+00:49:00.244 --> 00:49:00.524
+>> Yeah.
+
+00:49:00.524 --> 00:49:03.524
+>> And that could restart the entire
+
+00:49:03.524 --> 00:49:05.244
+purchase cycle for iPhones, right? If
+
+00:49:05.244 --> 00:49:05.964
+all of a sudden,
+
+00:49:05.964 --> 00:49:06.404
+>> Yeah.
+
+00:49:06.404 --> 00:49:07.964
+>> you know, upgrading it got you the
+
+00:49:07.964 --> 00:49:10.364
+ability to, you know, make movies on
+
+00:49:10.364 --> 00:49:12.364
+your phone or on your laptop. I mean, it
+
+00:49:12.364 --> 00:49:15.004
+just restarts the entire cycle of the
+
+00:49:15.004 --> 00:49:17.364
+hardware cycle gets started anew.
+
+00:49:17.364 --> 00:49:19.404
+>> Yeah, and think about the advantages.
+
+00:49:19.404 --> 00:49:22.164
+It's fully private, right? So it it
+
+00:49:22.164 --> 00:49:25.104
+really doesn't send your data to anyone.
+
+00:49:25.104 --> 00:49:27.344
+And it it's free. You know, like
+
+00:49:27.344 --> 00:49:28.944
+>> Unmetered, right? Unmetered.
+
+00:49:28.944 --> 00:49:30.824
+>> Yeah, it's it's like, you know, and and
+
+00:49:30.824 --> 00:49:32.784
+if you think of the of the world and
+
+00:49:32.784 --> 00:49:35.224
+think of the compute constraints that
+
+00:49:35.224 --> 00:49:38.704
+we're seeing on on AI, uh, you know, and
+
+00:49:38.704 --> 00:49:41.024
+and realize that, you know, your laptop
+
+00:49:41.024 --> 00:49:43.744
+basically half the time is is kind of
+
+00:49:43.744 --> 00:49:48.224
+like compute capacity that is unused.
+
+00:49:48.224 --> 00:49:51.464
+Um, it could be kind of like a a new new
+
+00:49:51.464 --> 00:49:54.064
+source of of of massive compute that
+
+00:49:54.064 --> 00:49:55.984
+could really help the field. So I'm I'm
+
+00:49:55.984 --> 00:49:56.584
+excited about that.
+
+00:49:56.584 --> 00:49:57.904
+>> I just realized we we could be in a
+
+00:49:57.904 --> 00:50:00.224
+really strange position where your your
+
+00:50:00.224 --> 00:50:02.544
+home country could be where open source
+
+00:50:02.544 --> 00:50:04.944
+thrives and America is where it gets
+
+00:50:04.944 --> 00:50:06.844
+banned. It'd be like the first time the
+
+00:50:06.844 --> 00:50:09.084
+United States becomes more regulated
+
+00:50:09.084 --> 00:50:12.004
+than France when it comes to an
+
+00:50:12.004 --> 00:50:13.404
+industry, yeah?
+
+00:50:13.404 --> 00:50:15.084
+>> But I I don't believe we'll we'll get
+
+00:50:15.084 --> 00:50:17.204
+there. Um, you know, we we spent quite a
+
+00:50:17.204 --> 00:50:19.004
+lot of time in DC. I think there's kind
+
+00:50:19.004 --> 00:50:23.364
+of like a a will to to understand, uh to
+
+00:50:23.364 --> 00:50:26.004
+to, uh you know, see things. I think I
+
+00:50:26.004 --> 00:50:28.724
+think there's some kind of like
+
+00:50:28.724 --> 00:50:32.004
+bipartisan support for for open source
+
+00:50:32.004 --> 00:50:34.804
+AI. We just need to keep being vocal, uh
+
+00:50:34.804 --> 00:50:36.924
+keep keep educating, keep keep
+
+00:50:36.924 --> 00:50:38.324
+explaining.
+
+00:50:38.324 --> 00:50:40.844
+Uh and you know, as as I said, we we're
+
+00:50:40.844 --> 00:50:42.724
+starting to see some sort of an American
+
+00:50:42.724 --> 00:50:44.764
+open source come back. You know, with
+
+00:50:44.764 --> 00:50:47.364
+Thinking Machine, with Amazon, with
+
+00:50:47.364 --> 00:50:48.524
+>> Oh, I was going to ask you, what do you
+
+00:50:48.524 --> 00:50:51.604
+think of Amazon's new model? They that
+
+00:50:51.604 --> 00:50:53.484
+Bezos actually took the time to tweet
+
+00:50:53.484 --> 00:50:55.324
+about it. That means it's important if
+
+00:50:55.324 --> 00:50:57.404
+Bezos tweets it. Yeah. Ergo.
+
+00:50:57.404 --> 00:50:59.484
+>> It's amazing. It's amazing because, you
+
+00:50:59.484 --> 00:51:03.125
+know, similarly to to Nvidia, Nvidia has
+
+00:51:03.125 --> 00:51:05.445
+all the incentives to really push open
+
+00:51:05.445 --> 00:51:07.925
+source because, you know, they they want
+
+00:51:07.925 --> 00:51:09.765
+as many companies as possible to become
+
+00:51:09.765 --> 00:51:12.085
+AI companies. It's it's the same for for
+
+00:51:12.085 --> 00:51:13.885
+Amazon, right?
+
+00:51:13.885 --> 00:51:16.045
+And obviously they have the compute.
+
+00:51:16.045 --> 00:51:16.325
+>> Yeah.
+
+00:51:16.325 --> 00:51:17.085
+>> Uh they can have
+
+00:51:17.085 --> 00:51:18.285
+>> Yeah, they got a little bit of compute.
+
+00:51:18.285 --> 00:51:18.565
+Yeah.
+
+00:51:18.565 --> 00:51:20.685
+>> Yeah, they they they can have, I think
+
+00:51:20.685 --> 00:51:24.085
+the the kind of talents uh that that is
+
+00:51:24.085 --> 00:51:26.125
+kind of like relentless in building kind
+
+00:51:26.125 --> 00:51:28.245
+of like better, better technology. So
+
+00:51:28.245 --> 00:51:31.085
+I'm I'm quite excited about it. Uh they
+
+00:51:31.085 --> 00:51:34.805
+made a big splash for what was more or
+
+00:51:34.805 --> 00:51:36.885
+less their first big release.
+
+00:51:36.885 --> 00:51:37.325
+>> Hm.
+
+00:51:37.325 --> 00:51:39.045
+>> And so if they keep kind of like
+
+00:51:39.045 --> 00:51:41.245
+iterating on on this, I'm I'm quite
+
+00:51:41.245 --> 00:51:42.145
+hopeful.
+
+00:51:42.145 --> 00:51:43.745
+And then you have a lot of also
+
+00:51:43.745 --> 00:51:46.665
+interesting other startups. You have uh
+
+00:51:46.665 --> 00:51:50.825
+RC, uh for example, a r c e e. Uh you
+
+00:51:50.825 --> 00:51:54.785
+have Reflection, you have uh Recursive.
+
+00:51:54.785 --> 00:51:58.505
+Um you know, uh yeah, you have the power
+
+00:51:58.505 --> 00:52:01.985
+of the startup ecosystem in the US. And
+
+00:52:01.985 --> 00:52:04.385
+if all of that starts to kind of like
+
+00:52:04.385 --> 00:52:09.145
+fuel the open source AI uh movement, it
+
+00:52:09.145 --> 00:52:11.545
+can go pretty fast and and we can take
+
+00:52:11.545 --> 00:52:13.145
+back the lead on open source AI for
+
+00:52:13.145 --> 00:52:13.825
+sure.
+
+00:52:13.825 --> 00:52:16.505
+>> Absolutely. And it will take away a lot
+
+00:52:16.505 --> 00:52:18.585
+of the handwringing over, oh, the
+
+00:52:18.585 --> 00:52:20.705
+Chinese models are number one. Like it
+
+00:52:20.705 --> 00:52:21.905
+really should be that we have some
+
+00:52:21.905 --> 00:52:23.905
+American contenders here. Listen,
+
+00:52:23.905 --> 00:52:25.485
+continued success. You're fighting the
+
+00:52:25.485 --> 00:52:28.405
+good fight. We're all behind you. And uh
+
+00:52:28.405 --> 00:52:30.165
+we got to figure out why Elizabeth
+
+00:52:30.165 --> 00:52:31.605
+Warren and Chuck Schumer and these
+
+00:52:31.605 --> 00:52:34.045
+people don't understand that they're
+
+00:52:34.045 --> 00:52:35.925
+supposed to be on the side of open
+
+00:52:35.925 --> 00:52:36.925
+source.
+
+00:52:36.925 --> 00:52:39.205
+It's so weird. You and I have been
+
+00:52:39.205 --> 00:52:42.405
+interacting with these folks on X and
+
+00:52:42.405 --> 00:52:44.765
+they don't understand that open source
+
+00:52:44.765 --> 00:52:46.845
+equals sovereignty and individual
+
+00:52:46.845 --> 00:52:47.725
+freedom.
+
+00:52:47.725 --> 00:52:49.365
+They're supposed to be on the side of
+
+00:52:49.365 --> 00:52:51.765
+freedom and democracy and they're
+
+00:52:51.765 --> 00:52:54.645
+actually arguing for consolidation. It's
+
+00:52:54.645 --> 00:52:55.525
+kind of [clears throat] mind-blowing
+
+00:52:55.525 --> 00:52:57.645
+that they don't understand how
+
+00:52:57.645 --> 00:53:00.525
+conflicted or non-logical their argument
+
+00:53:00.525 --> 00:53:01.045
+is, yeah?
+
+00:53:01.045 --> 00:53:02.567
+>> Yeah, we'll we'll get there. You know, I
+
+00:53:02.567 --> 00:53:04.405
+I I think we're still at the early days
+
+00:53:04.405 --> 00:53:06.527
+of of AI and and we'll do we'll do more
+
+00:53:06.527 --> 00:53:08.647
+kind of like education and I'm sure we
+
+00:53:08.647 --> 00:53:08.967
+we'll get there.
+
+00:53:08.967 --> 00:53:10.847
+>> Yeah, considering she pronounces
+
+00:53:10.847 --> 00:53:13.767
+Alibaba, Alibaba. We have some work to
+
+00:53:13.767 --> 00:53:15.527
+do. She doesn't even understand who
+
+00:53:15.527 --> 00:53:18.487
+Alibaba is. It's so crazy. Clem, thank
+
+00:53:18.487 --> 00:53:20.807
+you for the hour and have a great
+
+00:53:20.807 --> 00:53:21.927
+Christmas. Good luck with your
+
+00:53:21.927 --> 00:53:22.967
+daughters. We're going to get there.
+
+00:53:22.967 --> 00:53:24.527
+We're going to get there together. Uh
+
+00:53:24.527 --> 00:53:25.767
+keep fighting the good fight, brother.
+
+00:53:25.767 --> 00:53:29.047
+>> I'm going all in.
+
+00:53:34.121 --> 00:53:41.727
+[music]
+
+00:53:41.727 --> 00:53:45.287
+I'm going all in.
