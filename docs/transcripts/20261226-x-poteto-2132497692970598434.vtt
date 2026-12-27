@@ -1,0 +1,1693 @@
+WEBVTT
+
+00:00:00.530 --> 00:00:10.050
+Personally, I think that the best use of AI is really like someone you're pair programming
+
+00:00:10.050 --> 00:00:17.430
+with and not a tool to just replace the act of writing code or worse, outsourcing your
+
+00:00:17.430 --> 00:00:18.430
+thinking.
+
+00:00:18.430 --> 00:00:24.530
+And I think there's a tendency, because AI is so exciting, you want to put AI everywhere
+
+00:00:24.530 --> 00:00:29.010
+and be seen as someone who's very, you know, what do you call it,
+
+00:00:29.010 --> 00:00:35.330
+like on the ball, I guess, with AI, that you feel this pressure of like,
+
+00:00:35.330 --> 00:00:38.090
+you know, I'm just going to, I've got to increase my productivity,
+
+00:00:38.090 --> 00:00:42.210
+I've got to ship like 100 PRs this week and barely understand what I'm doing
+
+00:00:42.210 --> 00:00:47.050
+and, you know, vibe code my way to a million ARR or whatever.
+
+00:00:49.210 --> 00:00:53.850
+But I think, you know, one of the things that I've personally seen
+
+00:00:53.850 --> 00:01:00.090
+is that although when I use AI, I save some time, you know, writing the code, I actually find myself
+
+00:01:00.090 --> 00:01:06.230
+spending more time reviewing what the AI did and, like, correcting it. So, you know, like, I've tried
+
+00:01:06.230 --> 00:01:11.430
+the thing that a lot of people say, like, you know, you, instead of prompting an AI to just build
+
+00:01:11.430 --> 00:01:17.990
+the feature outright, you sort of get it to build a spec for you first, then you review that spec,
+
+00:01:18.470 --> 00:01:22.950
+and then you do that whole thing. Then it's like, okay, so I assume you can see my screen.
+
+00:01:23.470 --> 00:01:23.710
+Yes.
+
+00:01:23.910 --> 00:01:24.310
+Yeah, we're good.
+
+00:01:25.130 --> 00:01:30.830
+So yeah, today, yeah, I think the big theme for me as I've been using agents to write
+
+00:01:30.830 --> 00:01:35.350
+code, and I'm sure a lot of you have had the same experience as well, is how do you
+
+00:01:35.350 --> 00:01:35.850
+trust it?
+
+00:01:36.410 --> 00:01:41.290
+You know, especially if you are an engineer that's been writing code for a very long time,
+
+00:01:41.290 --> 00:01:46.870
+you have a lot of opinions and lessons that you've learned about doing good engineering.
+
+00:01:47.890 --> 00:01:52.370
+And when you see agents just, you know, winging it and, you know, guessing, hallucinating,
+
+00:01:52.370 --> 00:01:59.730
+uh you know confidently stating that they found the smoking gun uh for the hundredth time uh but
+
+00:01:59.730 --> 00:02:04.810
+it's actually not the real problem you lose a lot of trust and when you lose when you don't have
+
+00:02:04.810 --> 00:02:11.670
+much trust in your agents i feel like you you really can't get the most out of them and for me
+
+00:02:11.670 --> 00:02:17.050
+the parallel is like with management uh so if i'm in a manager an engineering manager of a team
+
+00:02:17.050 --> 00:02:24.030
+and I have a bunch of you know I have a team of engineers on my team and I don't trust them
+
+00:02:24.030 --> 00:02:29.110
+then the mode of operation I'm going to be in is going to be like micromanagement right I'll have
+
+00:02:29.110 --> 00:02:35.250
+to spend a lot of time looking over my reports shoulders and checking that they're doing their
+
+00:02:35.250 --> 00:02:42.500
+work well you know that they're not shipping bugs to production and so I drew this chart because
+
+00:02:42.500 --> 00:02:49.640
+uh it's not it's not a very scientific chart but like this is how i imagine myself and my journey
+
+00:02:49.640 --> 00:02:59.060
+through using agents so you know like fast forward or back forward uh or fast back uh fast
+
+00:02:59.060 --> 00:03:04.660
+backwards like a year or so when you know nobody was or not many people were using agents to code
+
+00:03:04.660 --> 00:03:14.000
+uh i think you uh you know get into this mode where you are in very heavily in the loop with
+
+00:03:14.000 --> 00:03:20.740
+one or several like a handful of agents and you find yourself just constantly figure uh you know
+
+00:03:20.740 --> 00:03:25.700
+trying to understand what your agents are doing uh and you're very very in the loop you're watching
+
+00:03:25.700 --> 00:03:32.460
+every single output you are sitting there prompting um and you really can't parallelize beyond that
+
+00:03:32.460 --> 00:03:35.700
+because you don't, again, you don't have that trust, right?
+
+00:03:35.720 --> 00:03:37.400
+You can't go to a hundred agents,
+
+00:03:38.240 --> 00:03:39.380
+like spawn a hundred agents
+
+00:03:39.380 --> 00:03:41.880
+when you don't even trust the output of one agent.
+
+00:03:43.360 --> 00:03:45.680
+So over the past five months,
+
+00:03:45.680 --> 00:03:47.140
+I feel like I've really been able to
+
+00:03:48.060 --> 00:03:51.420
+like ascend this trust curve.
+
+00:03:51.640 --> 00:03:55.140
+And now I'm at the point where I actually have,
+
+00:03:55.580 --> 00:03:57.220
+this sounds kind of scary to say this
+
+00:03:57.220 --> 00:03:58.940
+and it makes me sound like a slop artist,
+
+00:03:59.080 --> 00:04:00.240
+but I promise I'm not.
+
+00:04:00.240 --> 00:04:07.380
+but I actually have my agents now um auto-merging PRs for me uh which is like a wild thing to say
+
+00:04:07.380 --> 00:04:13.240
+but um like I woke up today and there were like 20 PRs landed and I just reviewed them
+
+00:04:13.240 --> 00:04:19.500
+on main like they were already landed and they were good uh so how did I get to that point
+
+00:04:19.500 --> 00:04:25.680
+it's basically what I wanted to talk about today uh and again like yeah feel free to
+
+00:04:25.680 --> 00:04:33.240
+jump in if you have questions Colin um but uh oh yeah of course I gotta show this this chart
+
+00:04:33.240 --> 00:04:43.990
+uh where uh no do not trust to someone requested to control my computer uh probably won't do that
+
+00:04:43.990 --> 00:04:51.690
+uh but yeah so this chart I think I I'm sharing this chart not to kind of like flex but to kind
+
+00:04:51.690 --> 00:04:56.690
+of show like the journey like so you can see like the curve like it sort of like inversely matches
+
+00:04:56.690 --> 00:05:03.610
+the contributions i've been able to land at cursor so i joined five months ago and five months ago
+
+00:05:03.610 --> 00:05:08.010
+like i said you know my first month i was like not very productive because i was you know i was
+
+00:05:08.010 --> 00:05:14.590
+learning the code base didn't know what the heck was going on and as i got more confident in my
+
+00:05:14.590 --> 00:05:21.830
+agents i've really been able to kind of ramp up my productivity and again like yeah like last month
+
+00:05:21.830 --> 00:05:28.910
+i shipped a thousand prs which is ridiculous uh and then this month we're only on the 12th i'm
+
+00:05:28.910 --> 00:05:38.030
+already at like almost 800 prs landed uh so the velocity is definitely high and you you i'm sure
+
+00:05:38.030 --> 00:05:42.510
+a lot of you will definitely be questioning like how how much of this code is actually good um
+
+00:05:42.510 --> 00:05:50.930
+and i think yeah that's definitely fair to question um but uh yeah i think i think if you
+
+00:05:50.930 --> 00:05:58.930
+set up your agents well, you can definitely get to a very similar level. And so I'm going to talk
+
+00:05:58.930 --> 00:06:07.050
+about how we do that. So for me, I think I'm curious, like, I guess, calling your experience
+
+00:06:07.050 --> 00:06:15.750
+as well. But for me, I think the most important skill that you should have in your toolbox when
+
+00:06:15.750 --> 00:06:21.930
+you work with agents is verification. And by verification, I mean the ability for an agent to
+
+00:06:21.930 --> 00:06:31.910
+actually run the code, uh, or take CPU traces or heap snapshots or, uh, you know, open an iOS
+
+00:06:31.910 --> 00:06:38.310
+simulator, whatever, you know, however your application is exposed to your users, it can do
+
+00:06:38.310 --> 00:06:45.690
+the same thing and, uh, run it for real and actually test and verify it don't work. Because
+
+00:06:45.690 --> 00:06:51.050
+that's the thing that really closes the loop. Uh, it doesn't guarantee your agent writes good code,
+
+00:06:51.050 --> 00:06:55.230
+but it allows them to at least write correct code,
+
+00:06:55.470 --> 00:06:57.890
+which is a really big step forward
+
+00:06:57.890 --> 00:06:59.810
+for being able to trust your agent.
+
+00:07:02.230 --> 00:07:08.350
+I can share one example that we have within cursor.
+
+00:07:10.430 --> 00:07:11.110
+Oops.
+
+00:07:12.450 --> 00:07:14.590
+Where? Let me open this.
+
+00:07:24.940 --> 00:07:25.340
+There you go.
+
+00:07:25.340 --> 00:07:34.360
+uh so for the for cursors agent window uh so this is actually an interesting story but uh when I
+
+00:07:34.360 --> 00:07:41.280
+joined cursor five months ago uh they're actually uh well I was supposed to join a different team
+
+00:07:41.280 --> 00:07:46.020
+I was supposed to join like the cloud agents team uh but then since I have a lot of experience
+
+00:07:46.020 --> 00:07:54.880
+working on react and agents window is a react application uh I was I was asked to basically
+
+00:07:54.880 --> 00:08:04.480
+help out with uh the agent window work uh but um there wasn't really a lot of like skills to help
+
+00:08:04.480 --> 00:08:09.300
+me so i just found myself like okay uh agents window is going to launch in like a week right
+
+00:08:09.300 --> 00:08:15.900
+we have a really tight deadline and um there was uh you know i was just sitting there like okay
+
+00:08:15.900 --> 00:08:20.020
+i'm going to open up the performance the the chrome dev tools and just like take a trace
+
+00:08:20.020 --> 00:08:25.300
+look at it myself and try to make sense of this flame graph and keep in mind i was just like in
+
+00:08:25.300 --> 00:08:30.220
+my first week so i had no idea what i was looking at no idea what you know i mean i had some idea
+
+00:08:30.220 --> 00:08:37.060
+but you know the code base was completely fresh to me uh and i realized like my agent had no idea
+
+00:08:37.060 --> 00:08:40.800
+either you know like i would take a screenshot of the trail download trace i would send it to it
+
+00:08:40.800 --> 00:08:45.880
+and it'd be like yeah it kind of looks like this you know uh and it would like confidently state
+
+00:08:45.880 --> 00:08:50.220
+like it's this thing and then I try to fix that and turns out that's not the actual thing
+
+00:08:50.220 --> 00:08:56.860
+so this was a very very slow process and if you've ever done any like performance work yourself or
+
+00:08:56.860 --> 00:09:01.240
+you know just even development with an agent where you don't have a verification skill
+
+00:09:01.240 --> 00:09:07.420
+you are the verifier right you you're the bottleneck you you tell your agent to do something
+
+00:09:07.420 --> 00:09:12.780
+and then it goes off and write some code then you open up your you know local dev build and then you
+
+00:09:12.780 --> 00:09:17.080
+start to say oh you know it doesn't work then you got to copy paste screen you know screenshots or
+
+00:09:17.080 --> 00:09:23.480
+console errors or whatever uh and then your agent like slowly kind of like uh you know works with
+
+00:09:23.480 --> 00:09:30.680
+that and then tries to understand it and um fix the thing but then you're constantly just in the
+
+00:09:30.680 --> 00:09:35.780
+loop and and being a bottleneck so there's really no way to parallelize so the control glass skills
+
+00:09:35.780 --> 00:09:42.160
+like one of the first skills i built uh for cursor uh and glass by the way is the code name for
+
+00:09:42.160 --> 00:09:50.240
+agents window that we use internally but it's just cursor i guess um and so this skill uh is
+
+00:09:50.240 --> 00:09:55.180
+i guess that the code itself is not super interesting your agent can very easily make
+
+00:09:55.180 --> 00:10:02.720
+one for you uh where if if you're building an electron app or a web app or even ios uh applications
+
+00:10:02.720 --> 00:10:10.620
+uh you can teach your agent how to use like the chrome dev tools protocol or through uh apple has
+
+00:10:10.620 --> 00:10:15.560
+some utilities as well for running the simulator and taking traces and controlling programmatic
+
+00:10:15.560 --> 00:10:23.400
+control as well. So that's really useful. But one thing I actually want to talk about
+
+00:10:23.400 --> 00:10:36.000
+is this thing. So this skill comes with this very unique feature called, or not feature,
+
+00:10:36.000 --> 00:10:43.400
+unique file called a feature map and so the story then is like i built this skill and so now the
+
+00:10:43.400 --> 00:10:51.600
+agent was able to uh actually run the agent window and take traces and whatnot uh but it had no idea
+
+00:10:51.600 --> 00:10:58.920
+what what the agent's window was so um you know like someone would say like oh the the left side
+
+00:10:58.920 --> 00:11:05.380
+bar is like laggy or something like that or you know the right side the the pr tab is not working
+
+00:11:05.380 --> 00:11:09.620
+and the agent would just be like kind of flailing around it would spend a lot of time trying to like
+
+00:11:09.620 --> 00:11:14.140
+look up the code and you know where is this feature how do i actually get to it on the ui
+
+00:11:14.140 --> 00:11:19.080
+which made it basically completely useless uh you know like we would i would run
+
+00:11:19.080 --> 00:11:25.840
+the skill locally and you know it would spawn a dev build uh but then it just be
+
+00:11:25.840 --> 00:11:30.040
+churning like i just try to click here it wouldn't know how to get to things
+
+00:11:30.040 --> 00:11:32.800
+and it was just an awful experience.
+
+00:11:33.960 --> 00:11:36.740
+So who is putting arrows on my screen?
+
+00:11:38.040 --> 00:11:42.380
+So yeah, this feature map has been really useful
+
+00:11:42.380 --> 00:11:44.520
+because it teaches the agent
+
+00:11:44.520 --> 00:11:46.980
+how to get to all of the features that you have.
+
+00:11:48.040 --> 00:11:51.260
+And in P-Stack, the plugin that I've made,
+
+00:11:51.800 --> 00:11:55.520
+if you search for P-Stack cursor on Google,
+
+00:11:55.640 --> 00:11:56.380
+you'll find it.
+
+00:11:57.020 --> 00:11:59.700
+But there is a create verification skill
+
+00:11:59.700 --> 00:12:03.620
+in that plugin where it actually helps you set up something like this for yourself,
+
+00:12:04.820 --> 00:12:09.060
+including the feature map. So it will actually explore the code and build up this initial
+
+00:12:09.060 --> 00:12:13.700
+feature map that tells your agent how to get to all of the different features that you have.
+
+00:12:14.660 --> 00:12:19.620
+And this is extremely powerful because now that you have these user reports that come in,
+
+00:12:20.900 --> 00:12:26.340
+you can actually map even like a vague report or even a screenshot. So we have this
+
+00:12:26.340 --> 00:12:33.540
+internally at Cursor, where we have a Slack channel with lots of people giving us feedback
+
+00:12:33.540 --> 00:12:40.360
+on the agents window and Rockbot and whatnot. And oftentimes the report is very bad,
+
+00:12:41.020 --> 00:12:45.500
+like very low quality. Like someone will just put, very often we get like a screenshot and then
+
+00:12:45.500 --> 00:12:49.660
+someone just says, question mark, question mark, question mark, like, what is this? And you know,
+
+00:12:49.660 --> 00:12:55.400
+like without this, your agents are like, I have no clue. Right. But with a feature map like this,
+
+00:12:55.400 --> 00:13:02.820
+It has a lot more context and understanding of how to actually navigate, how to get to all of the different features.
+
+00:13:03.880 --> 00:13:07.480
+So, like, you know, example, like, I guess, like, the sidebar, like, what is the sidebar?
+
+00:13:08.380 --> 00:13:14.640
+You know, like, all the different subfeatures that are present in it, like, from the user point of view,
+
+00:13:14.760 --> 00:13:22.220
+which is how to get to it, all the different keyboard shortcuts, even, like, the, what do you call it,
+
+00:13:22.220 --> 00:13:30.480
+The DOM elements or, yeah, like the attributes that you use for selecting things through the CDP are all there.
+
+00:13:31.140 --> 00:13:36.840
+So, again, yeah, this is, like, really, really powerful for agents.
+
+00:13:37.340 --> 00:13:45.740
+And a piece that ships that create verification skill, but also a maintain verification skill, so you can keep this up to date.
+
+00:13:46.560 --> 00:13:48.380
+Cool. Yeah, I was just going to ask how you created that.
+
+00:13:48.380 --> 00:13:53.040
+So do you mind sharing a little bit more about that process in the context of P-Stack and
+
+00:13:53.040 --> 00:13:54.980
+maybe just what P-Stack is for the folks who aren't familiar?
+
+00:13:56.620 --> 00:14:01.800
+Yeah, so P-Stack is pretty interesting because, well, first of all, the name is kind of goofy.
+
+00:14:02.560 --> 00:14:13.720
+Like the P in P-Stack is like potato, potato snack, because I, so there is a pretty famous
+
+00:14:13.720 --> 00:14:20.360
+person Gary Tan who is the CEO of Y Combinator and he's come up with this plugin called GStack
+
+00:14:20.360 --> 00:14:26.220
+GaryStack and funnily enough we share the last name we have no relations
+
+00:14:26.220 --> 00:14:31.680
+but I thought it would be funny to kind of you know poke fun at Gary and make PStack
+
+00:14:31.680 --> 00:14:40.340
+my version of his plugin but kind of just tailor it to my own set of engineering practices
+
+00:14:40.340 --> 00:14:46.820
+uh but I honestly actually never set out to build PSAC but it just started with a bunch of skills
+
+00:14:46.820 --> 00:14:51.900
+right like I started with that control glass skill and then I started with another skill like called
+
+00:14:51.900 --> 00:14:59.460
+how which I also noticed through like observing agents um so like you know in the early days of
+
+00:14:59.460 --> 00:15:04.700
+me you know trying to climb this ladder I was like super in the loop and I was basically nitpicking
+
+00:15:04.700 --> 00:15:11.620
+my agents to an extreme degree I was like I would tell it you know this feature has stopped working
+
+00:15:11.620 --> 00:15:19.380
+here's a bug report like why isn't it working and very often the agent would just like confidently
+
+00:15:19.380 --> 00:15:24.640
+state like oh it has to be this right it has to be this thing and I noticed like when I looked
+
+00:15:24.640 --> 00:15:30.620
+at the actual tool calls I noticed it wasn't actually reading the code that I thought should
+
+00:15:30.620 --> 00:15:35.200
+be affected and that made me just extremely suspicious and at that point else is i'm not
+
+00:15:35.200 --> 00:15:39.960
+gonna i can't trust any this agent anymore because it's just it's just completely hallucinating
+
+00:15:39.960 --> 00:15:47.760
+and i think i think it's very easy to just you know like build up that distrust and not and kind
+
+00:15:47.760 --> 00:15:54.080
+of feel helpless like you know you don't know how to help your agents succeed but like again i think
+
+00:15:54.080 --> 00:15:58.400
+the the management analogy is super helpful because like imagine if you were a manager
+
+00:15:58.400 --> 00:16:04.780
+of an engineering team and you had an engineer on your team who was a really good coder no business
+
+00:16:04.780 --> 00:16:09.840
+context whatsoever you know they just you just hired them and they onboarded you know like
+
+00:16:09.840 --> 00:16:17.340
+five seconds ago uh and so how do you actually teach that person to be effective so how you do
+
+00:16:17.340 --> 00:16:22.180
+that is through a skill uh a skill being just you know it's just markdown right but you know
+
+00:16:22.180 --> 00:16:29.500
+encodes a lot of information instructions a lot of uh you can really draw out a lot of
+
+00:16:29.500 --> 00:16:35.200
+intelligence from an agent by well some people on twitter call it like you know pull the agent
+
+00:16:35.200 --> 00:16:40.100
+to a different latent space which is kind of like a fancy way of just saying like since uh
+
+00:16:40.100 --> 00:16:46.380
+you know llms are sort of like they predict the next token uh when you give it some high quality
+
+00:16:46.380 --> 00:16:52.700
+tokens uh to begin with then you know it it can kind of pattern match on like a higher space that's
+
+00:16:52.700 --> 00:16:59.600
+you know smarter um so that's like a very interesting model there but yeah i built
+
+00:16:59.600 --> 00:17:06.660
+pstack very very incrementally uh so uh started with just really observing how agents you know
+
+00:17:06.660 --> 00:17:12.080
+all the different failure modes of of that agents were having and every time i saw that i just okay
+
+00:17:12.080 --> 00:17:17.680
+i'm just gonna make that a skill right like stop hallucinating actually go and search up look up
+
+00:17:17.680 --> 00:17:27.500
+the code use a lot of subagents uh and yeah stop guessing yeah that makes sense one one kind of
+
+00:17:27.500 --> 00:17:30.340
+follow-up question here uh both from myself and from a bunch of people in the chat so
+
+00:17:30.340 --> 00:17:35.380
+i guess it's two two parts so one is like how do you maintain these skills so like the product
+
+00:17:35.380 --> 00:17:38.340
+changes over time obviously there's a lot of people who shouldn't against the code base
+
+00:17:38.340 --> 00:17:43.540
+so how do these skills get maintained uh and then second to that is like how do you know when your
+
+00:17:43.540 --> 00:17:49.340
+verification is is good enough uh like and you know you can trust that the verification loops
+
+00:17:49.340 --> 00:17:56.470
+that you've built are gonna i guess you trust that the outputs uh when they're done uh yeah
+
+00:17:56.470 --> 00:18:01.650
+maybe i'll talk about um i think i'm somewhat related maybe i'll start with this one first
+
+00:18:01.650 --> 00:18:10.430
+so like how do i maintain these skills so um if you're not familiar with this concept
+
+00:18:10.430 --> 00:18:16.310
+an eval is essentially like a way to uh well i think the mental model i have is like it's like
+
+00:18:16.310 --> 00:18:22.950
+a unit test for an agent um and uh you can actually make your own evals you don't need
+
+00:18:22.950 --> 00:18:28.210
+like a special framework for them you can build you can you can build one depending on like you
+
+00:18:28.210 --> 00:18:35.510
+know how scientific and how rigorous you want to be uh my screen is red yeah there's a little button
+
+00:18:35.510 --> 00:18:40.750
+um sorry oh if you mind like disabling the drawing or something i can't see my screen
+
+00:18:40.750 --> 00:18:44.890
+yeah sorry if you guys could not draw on the screen that'd be great but um there's a little
+
+00:18:44.890 --> 00:18:54.450
+button in the control yeah the little drop down um i clear yeah okay yeah you got it perfect
+
+00:18:54.450 --> 00:19:04.730
+um yeah so evals are a way to unit test your skills basically and actually in pstack we ship
+
+00:19:04.730 --> 00:19:10.590
+uh under potato mode there's a playbook if you search for it called eval playbook um and it's
+
+00:19:10.590 --> 00:19:18.650
+uh uh it's like not it's actually pretty pretty rigorous the way it's done uh but um essentially
+
+00:19:18.650 --> 00:19:24.430
+what i do is i spawn a lot of different sub-agents i have like my main coordinator agent
+
+00:19:24.430 --> 00:19:32.850
+uh come up with a rubric for uh what i want the skill to do um and then it spawns all these
+
+00:19:32.850 --> 00:19:41.150
+sub-agents and it creates individual directories for them which are cleverly named to not let the
+
+00:19:41.150 --> 00:19:47.470
+sub-agent know that it's being evaluated because agents can actually tell and when they do they
+
+00:19:47.470 --> 00:19:55.430
+change their behavior. But it does a bunch of stuff like that to essentially yeah like test
+
+00:19:55.430 --> 00:20:01.690
+whether or not the skill I'm making or changing is actually doing what I think it does. And one
+
+00:20:01.690 --> 00:20:07.450
+the really nice things about Cursor is that we support so many different models, so you can
+
+00:20:07.450 --> 00:20:13.930
+actually eval your skill across all sorts of different models and get a sense of how well
+
+00:20:13.930 --> 00:20:19.690
+it performs across that different matrix, especially for the models that you use.
+
+00:20:21.450 --> 00:20:25.210
+So I do this a lot. Every time I modify a skill, I will run one of these,
+
+00:20:25.210 --> 00:20:32.130
+uh like the email playbook uh and make sure that you know it's actually leading to a result I want
+
+00:20:32.130 --> 00:20:39.510
+uh but I will say like maintaining skills is actually pretty hard uh it requires I think a lot
+
+00:20:39.510 --> 00:20:47.250
+of taste and observation so you kind of need to be very good at being a backseat driver you know
+
+00:20:47.250 --> 00:20:52.070
+I mean like if you do pair if you've ever done pair programming for example uh and you watch a
+
+00:20:52.070 --> 00:20:56.030
+co-worker code and you just like you could probably do this better you know you could do
+
+00:20:56.030 --> 00:21:00.150
+you know like why did you not do this right you you ask a lot of questions to your co-worker
+
+00:21:00.150 --> 00:21:04.650
+and it's kind of a similar thing here you like you don't want to just be a passive observer of
+
+00:21:04.650 --> 00:21:09.530
+agent you want to be very in the driver's seat in the initial stages when you're building up your
+
+00:21:09.530 --> 00:21:14.390
+own set of skills uh you know obviously you can use something like PSAC but if you're building
+
+00:21:14.390 --> 00:21:20.110
+your own set of skills it's very I think you know opening up the all the tool calls and like reading
+
+00:21:20.110 --> 00:21:26.790
+the code and reading all the, uh, the agent behavior and their thinking blocks is a really
+
+00:21:26.790 --> 00:21:32.970
+great way to see where they, they fail, right? Like what, what, you know, where are they being
+
+00:21:32.970 --> 00:21:38.270
+done? And then you can go and build a skill for that. And then with verification, how you trust
+
+00:21:38.270 --> 00:21:43.490
+it is it's, I think it's also a very similar iteration loop, uh, where, you know, like I
+
+00:21:43.490 --> 00:21:49.330
+actually did the same process for verifying the verification skill, where I actually get...
+
+00:21:51.250 --> 00:21:55.490
+So one thing that's interesting about evals is that you can sort of hill climb them,
+
+00:21:55.490 --> 00:22:02.130
+meaning that your eval can produce a score, right? A score that you can get your coordinator to
+
+00:22:02.130 --> 00:22:10.370
+produce, but also you can have a judge agent of a different model to kind of cross-reference and
+
+00:22:10.370 --> 00:22:15.410
+make sure that the first model is not being biased, right? The model that's judging all of
+
+00:22:15.410 --> 00:22:20.690
+the sub-agents that are running the thing. But you can also like hill climb. So meaning that you can
+
+00:22:20.690 --> 00:22:27.330
+you can use like slash loop in cursor. And you can say, okay, keep looping on this eval, right,
+
+00:22:27.330 --> 00:22:33.250
+until everything is 10 out of 10, as an example. And I did the same, basically the same approach
+
+00:22:33.250 --> 00:22:38.530
+with the control skill. And so I kind of, it was very, it was very hands-off actually. So, you know,
+
+00:22:38.530 --> 00:22:45.710
+know, I kind of built that skill that way, like the CLI in that skill, and over time
+
+00:22:45.710 --> 00:22:51.390
+it's gotten really good, but yeah, it was definitely not super smooth at the beginning.
+
+00:22:51.530 --> 00:22:58.110
+It required a lot of iteration, and I think there's an analogy here for me, which is,
+
+00:22:58.110 --> 00:23:05.050
+well, I make this analogy later in a different slide on my drawing here, but I think of it like,
+
+00:23:05.050 --> 00:23:13.210
+uh you know as a as a engineer now you're sort of more like you uh like maybe a manager or
+
+00:23:13.210 --> 00:23:19.930
+the analogy i like is like you're like a chef in a restaurant uh you're the head chef uh you're
+
+00:23:19.930 --> 00:23:24.290
+not cooking all the food yourself anymore you have a team of cooks right you have line cooks
+
+00:23:24.290 --> 00:23:30.470
+you have a sous chef you have you know all these different stations um and it's your job to really
+
+00:23:30.470 --> 00:23:34.870
+design the environment you know you you're in charge of setting up the kitchen you're in charge
+
+00:23:34.870 --> 00:23:42.610
+of you know like giving tasks to different people so um yeah it's a very interesting
+
+00:23:42.610 --> 00:23:49.950
+way of working uh but yeah that's that's how i've basically built uh these verification skills
+
+00:23:49.950 --> 00:23:56.170
+yeah just just one fault there on like to go try to go one layer deeper so are you let's say we
+
+00:23:56.170 --> 00:24:02.770
+wanted to build um an eval or a skill for for something and we wanted to kind of get better
+
+00:24:02.770 --> 00:24:07.130
+on its own which is is what i think you're suggesting uh are you doing that in like a
+
+00:24:07.130 --> 00:24:12.250
+work tree kind of isolated with like the sub agents and then the reviewer agents and and all
+
+00:24:12.250 --> 00:24:17.010
+that is it happening like in some type of cloud hosted environment like what's the the more the
+
+00:24:17.010 --> 00:24:21.370
+practical steps if i wanted to go do this uh and like set up a verification system for something
+
+00:24:21.370 --> 00:24:28.570
+what would i what would i do or where would i start um i think that uh the best place to start
+
+00:24:28.570 --> 00:24:33.850
+is local because you can observe you can definitely observe what your agents are doing so
+
+00:24:33.850 --> 00:24:39.210
+if you're building a verification skill for yourself, I would definitely start local and
+
+00:24:39.210 --> 00:24:45.490
+just have your agent bring up the application, whether it's like a CLI or a desktop app or
+
+00:24:45.490 --> 00:24:51.250
+whatever. And so you can actually observe, right? You can see how the agent is interacting with the
+
+00:24:51.250 --> 00:24:58.390
+application. You can see it, you know, how it calls like the different APIs that allow it to
+
+00:24:58.390 --> 00:25:07.750
+interact with the application. But for me personally, I have basically been kind of all
+
+00:25:07.750 --> 00:25:14.230
+in, mostly all in on cloud agents because they're extremely powerful. And the really powerful thing
+
+00:25:14.230 --> 00:25:19.230
+about Cursor is the cloud agents actually, where if you spend a little bit of time setting up your
+
+00:25:19.230 --> 00:25:24.590
+environment, these control skills, these verification skills pay a huge amount of
+
+00:25:24.590 --> 00:25:31.370
+dividends because it's not just something that makes you as a single engineer better it actually
+
+00:25:31.370 --> 00:25:36.870
+levels up your whole team uh and even your whole company because uh you can actually start thinking
+
+00:25:36.870 --> 00:25:42.490
+about cloud agents you can start thinking about automations that automatically do things like
+
+00:25:42.490 --> 00:25:49.810
+uh i'll i get i kind of talk about this a bit later but i'll just kind of get into it uh where
+
+00:25:49.810 --> 00:26:04.670
+For example, I talk a lot about this agent we have called Benny, who takes all of the bug reports that we get, and it automatically goes off in the cloud, opens up its desktop.
+
+00:26:05.090 --> 00:26:15.590
+It runs Cursor in its own computer, and it uses the same control skills to interact with the application and try to reproduce the bug or the user report.
+
+00:26:15.590 --> 00:26:21.750
+right and this is so so powerful because at once i can immediately i get so much information from
+
+00:26:21.750 --> 00:26:27.190
+this automatically like here in this example you can see that uh the benny actually reproduced the
+
+00:26:27.190 --> 00:26:33.830
+bug uh but it's already fixed on main so it actually confirms that we fixed this problem
+
+00:26:33.830 --> 00:26:39.490
+already and all i need to do is just release another build of of cursor uh so that's like
+
+00:26:39.490 --> 00:26:44.430
+huge information there that i didn't have to go off and sit with an agent you know and spend an
+
+00:26:44.430 --> 00:26:49.410
+hour trying to feel like is this fixed is this not fixed so you you you gain back so much time
+
+00:26:49.410 --> 00:26:54.550
+uh but you know everybody on my team benefits from this everybody in the company benefits from
+
+00:26:54.550 --> 00:27:02.790
+this uh so definitely think that uh you know keeping these using cloud agents is super powerful
+
+00:27:02.790 --> 00:27:08.830
+uh but yeah it's like a journey you have to trust it first right before you you get to this point
+
+00:27:08.830 --> 00:27:13.710
+and that's it goes back to what i was saying here where you know it's very hard it's almost
+
+00:27:13.710 --> 00:27:18.970
+impossible and I would definitely encourage you not to try to jump from you know like if you're
+
+00:27:18.970 --> 00:27:25.330
+still in this zone you don't want to jump to like I'm going to spawn a hundred or thousands of
+
+00:27:25.330 --> 00:27:30.710
+cloud agents right now because you're just going to waste a lot of tokens and it's going to be
+
+00:27:30.710 --> 00:27:36.250
+extremely expensive yeah so just to kind of recap so far basically the if we wanted to go on the
+
+00:27:36.250 --> 00:27:41.790
+journey that you've kind of gone on it would be just start with verification building some some
+
+00:27:41.790 --> 00:27:46.810
+skills and some some ways of determining that the agents are producing at least like correct code
+
+00:27:46.810 --> 00:27:49.710
+whether like you said whether it's good code or not is maybe a separate question but like it's
+
+00:27:49.710 --> 00:27:54.770
+it's technically solving the problem by looking at you know stack traces looking at you know the
+
+00:27:54.770 --> 00:27:59.750
+actual behavior in the app and so on and then once we trust it locally then we can start to think
+
+00:27:59.750 --> 00:28:04.570
+about scaling into the cloud and running more agents that are picking up signals I guess on
+
+00:28:04.570 --> 00:28:07.850
+their own right so whether that's like a bug report that comes in or something they can go
+
+00:28:07.850 --> 00:28:13.110
+pick it up and solve the problem and give us back a PR and then maybe the last step is like
+
+00:28:13.110 --> 00:28:18.530
+auto-merging the PRs which uh is where you're at and maybe not where everyone is at um and then
+
+00:28:18.530 --> 00:28:23.910
+reviewing them on main but um is that about right yeah exactly I think yeah that's why I drew this
+
+00:28:23.910 --> 00:28:29.810
+this uh this curve right because that this basically describes my journey of you know when
+
+00:28:29.810 --> 00:28:35.530
+I started barely could use a couple agents and I was just observing every single thing I think
+
+00:28:35.530 --> 00:28:40.570
+there's really no shortcut for going from here to there because this is really about your personal
+
+00:28:40.570 --> 00:28:46.070
+level of trust in agents right um obviously you know as an engineer you don't want to just slop
+
+00:28:46.070 --> 00:28:53.370
+code into production so how do you actually build up that trust takes um a lot of uh i guess taste
+
+00:28:53.370 --> 00:28:59.970
+and judgment um but uh you know like i think plugins like pstack definitely kind of help you
+
+00:28:59.970 --> 00:29:07.590
+uh get up to speed much quicker uh and so i guess it's like if you trust me and you trust pstack
+
+00:29:07.590 --> 00:29:13.170
+then in by extension you can maybe trust your agents but if you don't trust me and i definitely
+
+00:29:13.170 --> 00:29:20.130
+would not encourage people to blindly trust me uh uh you know if you build up your own set of
+
+00:29:20.130 --> 00:29:25.290
+skills that you can obviously you know take a look at pstack and kind of fork it make it your own
+
+00:29:25.290 --> 00:29:31.350
+improve the skills definitely encourage that but for me it's really all about it just keeps coming
+
+00:29:31.350 --> 00:29:36.510
+back to trust you know every one of us here in this chat have a different standard for engineering
+
+00:29:36.510 --> 00:29:44.370
+and there are different things that are important for us in our code base and when you are able to
+
+00:29:44.370 --> 00:29:49.430
+encode all of that into skills and you can verify that your agent is actually doing them that allows
+
+00:29:49.430 --> 00:29:56.910
+you to really kind of ascend this curve and um uh you know start automating things uh there's
+
+00:29:56.910 --> 00:30:02.630
+another piece i wanted to talk about um if there's yeah go for it i'll pick up more questions as i go
+
+00:30:02.630 --> 00:30:06.550
+but yeah i think there's a third part to this which i haven't talked about yet which is
+
+00:30:06.550 --> 00:30:13.070
+kind of an interesting one which is like refactoring and rewriting like one of the uh i guess most
+
+00:30:13.070 --> 00:30:18.770
+controversial one of the most controversial topics in the industry i think is like should
+
+00:30:18.770 --> 00:30:25.370
+you rewrite your app or not um because i think engineers are very prone to this where especially
+
+00:30:25.370 --> 00:30:29.670
+when you join a company you come in and you see like the code base and you're like man this is
+
+00:30:29.670 --> 00:30:34.350
+shit like who wrote this code you know it's terrible i want to rewrite the whole thing
+
+00:30:34.350 --> 00:30:41.270
+there is a very common inclination and i think a lot of you know before agents um and i guess
+
+00:30:41.270 --> 00:30:47.370
+arguably even now people will definitely discourage you from rewriting stuff but i'm actually here to
+
+00:30:47.370 --> 00:30:55.650
+make a case for why you might want to consider it um because i think it really depends uh you know
+
+00:30:55.650 --> 00:31:01.550
+brownfield applications i think are actually in a pretty good spot especially if they're set up
+
+00:31:01.550 --> 00:31:07.330
+well already uh and like recently i've been talking to some people but uh you know i was
+
+00:31:07.330 --> 00:31:15.750
+just observing i just noticed this parallel which is that a lot of big tech company problems are now
+
+00:31:15.750 --> 00:31:20.910
+everybody's problems um and the big tech company problem you know like when i was working at meta
+
+00:31:20.910 --> 00:31:26.250
+like we had this giant monorepo we had like i don't know tens of thousands of engineers just
+
+00:31:26.250 --> 00:31:33.450
+you know like banging on their keyboards and shipping code and a lot of really great engineers
+
+00:31:33.450 --> 00:31:39.410
+at meta uh but uh i'll say like you know you'll be surprised that the code quality is actually
+
+00:31:39.410 --> 00:31:45.810
+not that good um and so i often joke that like you know before ai sloth we had human sloth
+
+00:31:45.810 --> 00:31:52.470
+um and so uh you know i think a lot of big tech infra like uh like what meta has or google
+
+00:31:52.470 --> 00:31:57.570
+you know you know really big tech companies are actually designed for that where you're sort of
+
+00:31:57.570 --> 00:32:03.390
+like you're catering to the the you know like uh that sounds so bad to say but like the the least
+
+00:32:03.390 --> 00:32:09.250
+capable engineer on your team right you build you build frameworks you build conventions you build
+
+00:32:09.250 --> 00:32:14.170
+guardrails you know you restrict credentials so that you know your intern doesn't wipe your
+
+00:32:14.170 --> 00:32:22.430
+production database um there's uh you know if you have that level of infra already i think your
+
+00:32:22.430 --> 00:32:28.050
+agents can actually already do a very solid job right because they have the the guardrails are
+
+00:32:28.050 --> 00:32:34.650
+already in place for agents to not cause havoc or not cause too much havoc uh in your codebase
+
+00:32:34.650 --> 00:32:40.490
+um and you can always add more you know guardrails uh but i think like greenfield applications
+
+00:32:40.490 --> 00:32:46.130
+especially are you know like the brand new applications are like the biggest risk in my
+
+00:32:46.130 --> 00:32:51.730
+opinion uh and also the greatest opportunity because you know if you vibe code a project
+
+00:32:51.730 --> 00:32:57.610
+uh a prototype um like we did for grokbot you know grokbot was spun up very very very quickly
+
+00:32:57.610 --> 00:33:02.910
+um and if you if you haven't heard of grokbot it's like a new application we just launched
+
+00:33:02.910 --> 00:33:09.910
+yesterday uh it's it's really cool uh lets you orchestrate your create like individual agents
+
+00:33:09.910 --> 00:33:13.530
+that have their own identity and you can kind of orchestrate them it's super cool definitely check
+
+00:33:13.530 --> 00:33:19.530
+it out but yeah that was it's like a very it was a very greenfield application like most prototypes
+
+00:33:19.530 --> 00:33:27.390
+are so it's like vibe coded very quickly humans were not reading the code at all and uh i had
+
+00:33:27.390 --> 00:33:37.150
+this tweet recently where I said something about organic architecture. Maybe I'll find it. But
+
+00:33:37.150 --> 00:33:43.730
+the idea is that when you have a completely vibe-coded application, you essentially have
+
+00:33:43.730 --> 00:33:51.350
+no guardrails whatsoever. So your agents, when you give them a task, they will just solve it in
+
+00:33:51.350 --> 00:33:58.650
+whatever method is the most convenient. And over time you get into this, uh, situation where you
+
+00:33:58.650 --> 00:34:04.070
+have a code base that is spiraling out of control because you don't understand it. Uh, your agents
+
+00:34:04.070 --> 00:34:09.810
+understand it, I guess, in a way, but like they've built something that is, you know, optimized for
+
+00:34:09.810 --> 00:34:16.170
+short, for shortcuts. Uh, and, uh, you know, it will, you will suffer, you have a lot of issues
+
+00:34:16.170 --> 00:34:24.750
+use with that application. So I think starting your code base with like very strong strings is
+
+00:34:24.750 --> 00:34:32.090
+very much needed because like when you have a code base that you can trust, right, when you
+
+00:34:32.090 --> 00:34:39.110
+have guardrails that actually help you, help your agents write good code, you can get into the,
+
+00:34:39.110 --> 00:34:44.570
+you know, like into this part of the curve where I, where I, like I said, you know, I woke up today
+
+00:34:44.570 --> 00:34:47.970
+and I had like 20 PRs merged by my agents.
+
+00:34:48.570 --> 00:34:51.410
+And that's because I invested a lot of time,
+
+00:34:52.070 --> 00:34:55.290
+over 600 PRs I calculated yesterday
+
+00:34:55.290 --> 00:34:58.830
+when I refactored all of GrokBot
+
+00:34:58.830 --> 00:35:01.010
+to this new architecture that I've been building.
+
+00:35:03.430 --> 00:35:05.190
+And yeah, I've gotten to a point
+
+00:35:05.190 --> 00:35:09.330
+where I really don't look at the code anymore.
+
+00:35:09.990 --> 00:35:13.170
+And I say that not just to sell you tokens,
+
+00:35:13.170 --> 00:35:17.750
+But because it took a lot of work to get to that point,
+
+00:35:17.810 --> 00:35:21.230
+I spent a lot of tokens to get the code base to this point
+
+00:35:21.230 --> 00:35:22.890
+where I no longer have to look at it.
+
+00:35:23.670 --> 00:35:27.050
+But I'm very excited because of the potential
+
+00:35:27.050 --> 00:35:30.110
+where this doesn't just benefit me.
+
+00:35:30.210 --> 00:35:32.910
+It benefits everyone contributing to GrokBot.
+
+00:35:33.330 --> 00:35:37.130
+And it also empowers designers and product managers
+
+00:35:37.130 --> 00:35:42.350
+and even GTM people to add features to GrokBot.
+
+00:35:42.350 --> 00:35:59.090
+And I don't have to worry, you know, I don't have to wake up at night in the middle of the night and worry like, oh, shit, someone's just merged a perf regression, right? I have a ton of constraints and CI is like, it's actually very annoying to write code in, in Grothwa, but like agents absorb all of that annoyance.
+
+00:36:00.510 --> 00:36:03.730
+But yeah, I'm happy to talk about what exactly that is.
+
+00:36:03.730 --> 00:36:11.090
+um yeah i think one question um yeah before we get into the this part here is just around that
+
+00:36:11.090 --> 00:36:15.650
+element of like what your your your ci looks like or maybe some of the constraints and then also
+
+00:36:15.650 --> 00:36:20.330
+like the average pr size i saw a question about that earlier just to give people a you know kind
+
+00:36:20.330 --> 00:36:23.650
+of a glance it doesn't have to be like mathematically average but just uh you know
+
+00:36:23.650 --> 00:36:30.250
+like what generally the size of the pr is um if it's only a couple lines of code or you know um
+
+00:36:30.250 --> 00:36:39.810
+yeah um I think it depends on me I'm trying to do this in a way where I'm not gonna like
+
+00:36:39.810 --> 00:36:44.270
+yeah you don't have to share the actual number of you like the actual average just this is fine
+
+00:36:44.270 --> 00:36:50.770
+benchmark but like we have so okay this is not that interesting but uh well fun fact
+
+00:36:50.770 --> 00:36:58.550
+is that virtualization in grokbot and in uh cursor is actually powered by uh pretext
+
+00:36:58.550 --> 00:37:05.490
+uh which is a sort of new library that someone's built um that's really interesting you should you
+
+00:37:05.490 --> 00:37:11.190
+should check it out but that's not really that important uh i think the average pr size i actually
+
+00:37:11.190 --> 00:37:17.190
+don't know i don't know if i want to click on these uh i probably can but i would say like
+
+00:37:17.190 --> 00:37:23.450
+they can range anywhere from a few hundred lines or 50 lines to like a thousand depending on what
+
+00:37:23.450 --> 00:37:28.830
+the thing is doing uh so like here i'm actually like deleting a bunch of files so i expect that
+
+00:37:28.830 --> 00:37:36.050
+it's just just like mostly deletion uh but yeah it kind of varies there's no like yeah there's
+
+00:37:36.050 --> 00:37:40.510
+no like hard cap or other they're all like 50 line there's definitely no hard cap but i do
+
+00:37:40.510 --> 00:37:47.350
+encourage my agents to split up their work into multiple prs uh i do that mostly because uh
+
+00:37:47.350 --> 00:37:53.790
+um i like i like the idea of the i guess maybe this is much harder to do now as in the world
+
+00:37:53.790 --> 00:37:58.470
+of agents and you have like so many commits but i like the idea that you know the git history is a
+
+00:37:58.470 --> 00:38:06.070
+very rich source of context uh and i like the i like each pr to sort of atomically describe what
+
+00:38:06.070 --> 00:38:11.870
+that small piece of thing is doing which also makes it easier for me to revert changes and
+
+00:38:11.870 --> 00:38:17.610
+like figure out you know oh I shipped a bug and it's just it's here it's not in this 40,000 line
+
+00:38:17.610 --> 00:38:27.350
+PR where who knows what landed in there but I don't have a hard cap on PR size. Cool and then
+
+00:38:27.350 --> 00:38:32.210
+yeah also quick question on like CI so again you don't have to go into like the screen share like
+
+00:38:32.210 --> 00:38:36.950
+your CI does but just generally would you describe what the CI kind of looks like
+
+00:38:36.950 --> 00:38:45.810
+uh or how strict it is uh yeah so uh well specifically for grokbot so dune is the it's
+
+00:38:45.810 --> 00:38:50.330
+the sort of cheeky code code name for the architecture that we've built for
+
+00:38:50.330 --> 00:38:59.390
+grokbot um the ci looks pretty annoying because there's checks for everything so like literally i
+
+00:38:59.390 --> 00:39:04.630
+have um uh well if you've written any react for example you know you know that one of the biggest
+
+00:39:04.630 --> 00:39:13.750
+foot guns in React as a use effect. So in Dune and in GrofBot, we've banned use effect. So Dune
+
+00:39:13.750 --> 00:39:19.750
+is just, the mental model of what Dune is, you can kind of think of it as like Next.js for
+
+00:39:19.750 --> 00:39:26.390
+Electron apps, and it's designed for agents to write, and it's like custom for, you know, our
+
+00:39:26.390 --> 00:39:32.210
+agent-powered applications. So the CI checks are very like specific to that, like, you know,
+
+00:39:32.210 --> 00:39:39.670
+don't use use effect it's it's it's banned like ci will fail uh and yell at you we have like some
+
+00:39:39.670 --> 00:39:43.790
+of the more interesting ones that people might raise eyebrows is like i actually banned code
+
+00:39:43.790 --> 00:39:52.410
+comments as well uh which is very interesting um but i've noticed that 99 of the time agents just
+
+00:39:52.410 --> 00:39:57.670
+write code comments that kind of describe some historical thing that is actually totally irrelevant
+
+00:39:57.670 --> 00:40:03.310
+to the code um like it will often say like you know oh lauren said you should never do this and
+
+00:40:03.310 --> 00:40:08.790
+it's now in the code comment like what like why what that was i didn't say that as like a durable
+
+00:40:08.790 --> 00:40:14.130
+you know global rule i just meant like your this pr sucks and you should change that part
+
+00:40:14.130 --> 00:40:21.350
+agents don't really understand us that well surprisingly uh and or they kind of assume
+
+00:40:21.350 --> 00:40:27.270
+too much and they kind of do things in like very stupid ways so like yeah we just ban everything
+
+00:40:27.270 --> 00:40:34.350
+everything you can imagine like the agents are bad at we ban uh so one example that we actually
+
+00:40:34.350 --> 00:40:40.250
+suffer a lot in the agents window is we have uh you know if you've used agents window you've
+
+00:40:40.250 --> 00:40:45.050
+definitely seen performance issues and you know we're constantly trying to fix them uh but it's
+
+00:40:45.050 --> 00:40:50.430
+like a it's a never-ending struggle because there's so many pull requests that get merged
+
+00:40:50.430 --> 00:40:56.930
+any one of them could just regress performance or stability or reliability uh you know the agents
+
+00:40:56.930 --> 00:41:01.930
+Windows doesn't have this architecture yet. I plan to bring this learning back there and kind
+
+00:41:01.930 --> 00:41:11.090
+of refactor everything there. But it just regresses super often because there's just one example is
+
+00:41:11.090 --> 00:41:18.390
+like we have very poor isolation between processes. So like on Electron, you have a renderer thread
+
+00:41:18.390 --> 00:41:23.170
+that renders your UI, but you also have like a main thread that you can run other code that
+
+00:41:23.170 --> 00:41:29.730
+doesn't need to block the renderer, but we do a poor job of separating those things,
+
+00:41:29.730 --> 00:41:34.930
+and so oftentimes you just accidentally have code that gets pulled into running on the renderer
+
+00:41:34.930 --> 00:41:40.770
+thread, and then all of a sudden you're competing with the renderer that, you know, that has a very,
+
+00:41:40.770 --> 00:41:47.490
+if you want like 60 FPS, you have to, every frame that gets drawn has to be done in 16 milliseconds,
+
+00:41:47.490 --> 00:41:53.010
+So very, very small, you know, deadline per frame, if you want, you know, a very smooth product.
+
+00:41:53.650 --> 00:41:57.970
+And when you start building, bringing in, accidentally bringing in, you know, things that are
+
+00:41:57.970 --> 00:42:04.050
+like very computationally heavy, or they have a lot of IO, then you just get into like a lot of
+
+00:42:04.050 --> 00:42:10.450
+jank. And your FPS really drops, you start, you know, losing frames, you get long tasks that
+
+00:42:11.090 --> 00:42:14.450
+take more than 16 milliseconds, and you just get this really choppy experience.
+
+00:42:14.450 --> 00:42:20.290
+so all of those patterns that we've learned basically building electron apps we've encoded
+
+00:42:20.290 --> 00:42:26.150
+into this framework and it becomes like a hard failure so i literally in in grokbot we literally
+
+00:42:26.150 --> 00:42:35.090
+have a directory called electron main electron renderer and we have uh import uh ci i guess where
+
+00:42:35.090 --> 00:42:40.470
+we actually check the dependency graph to make sure they're not accidentally importing code from
+
+00:42:40.470 --> 00:42:48.590
+one directory to another. Uh, so that's enforced by CI, um, as well as bug bots, uh, which is our,
+
+00:42:48.590 --> 00:42:55.070
+which cursor's, um, like code review tool that runs on CI, uh, you know, in our agents MD,
+
+00:42:55.210 --> 00:43:01.450
+it's everywhere. Like, so I, I, I, um, I have this thing here where I talk about like,
+
+00:43:02.130 --> 00:43:06.790
+um, you know, like there are multiple layers, I think, for building a good code base.
+
+00:43:06.790 --> 00:43:13.130
+obviously the code base is one where if you have an architecture like this where it's extremely
+
+00:43:13.130 --> 00:43:19.250
+strict you know the the way to build features is very conventional that's like the strongest
+
+00:43:19.250 --> 00:43:26.930
+strongest level of enforcement because agents just love to copy existing patterns so one example of
+
+00:43:26.930 --> 00:43:32.670
+this in Grogbot is like we have this these concepts called like a feature and we have entry points and
+
+00:43:32.670 --> 00:43:38.830
+transcript cards like oh you know the cards that you see in the chat these are all like like nouns
+
+00:43:38.830 --> 00:43:45.850
+i guess in in the framework and so there's a very conventional way of creating them and so like a
+
+00:43:45.850 --> 00:43:50.930
+feature is all in a single directory as an example and so all of the code that contributes to that
+
+00:43:50.930 --> 00:43:56.230
+feature lives in one directory so it's all co-located in one place makes it super easy you
+
+00:43:56.230 --> 00:44:01.050
+know agents don't have to like uh grab around and try to figure out like where all the things are
+
+00:44:01.050 --> 00:44:07.550
+it just looks at the feature and like oh okay i'm working on the onboarding feature in grokbot uh
+
+00:44:07.550 --> 00:44:12.910
+i'm just gonna work in this directory and for 80 of the work it's mostly just very encapsulated
+
+00:44:12.910 --> 00:44:20.410
+there but uh like it's like very it's like design again for you know like the dumbest agent like
+
+00:44:20.410 --> 00:44:26.490
+you don't have to think right the the the one of the key principles i have for this framework is
+
+00:44:26.490 --> 00:44:33.910
+like the shortest, the shortest path is the best path. So, uh, because that plays exactly to how
+
+00:44:33.910 --> 00:44:38.650
+agents love to write code is like, they like to take shortcuts really, you know, they'll find the
+
+00:44:38.650 --> 00:44:44.450
+quickest way to solve the problem. So why not make that the best way to solve the problem?
+
+00:44:45.110 --> 00:44:52.410
+Uh, so I, I probably won't get into all the specific details. Um, and, uh, the, this framework
+
+00:44:52.410 --> 00:44:56.090
+is really more of a collection of ideas and principles rather than something that will
+
+00:44:56.090 --> 00:45:01.910
+open source uh you can you can you know screenshot this i guess if you want and uh tell your agent
+
+00:45:01.910 --> 00:45:09.470
+to uh do some build build something like this for you too um yeah but it's really all about the
+
+00:45:09.470 --> 00:45:15.430
+layers uh you know like the the code base is one part with features uh and directories and you know
+
+00:45:15.430 --> 00:45:22.490
+import or blocking import dependencies uh that shouldn't be imported uh but and and it all
+
+00:45:22.490 --> 00:45:29.370
+enforces that and static analysis so like uh there's ci checks we have a lot of lints for
+
+00:45:29.370 --> 00:45:36.010
+bad patterns that we observe uh compiler diagnostics uh there's also rules and bugbot which are
+
+00:45:36.730 --> 00:45:45.290
+um i think like three four five are more soft right these two actually make make ci read right
+
+00:45:45.290 --> 00:45:49.770
+so that you know there's a hard constraint where the agent can't just write crappy code
+
+00:45:49.770 --> 00:45:58.810
+for rules and skills and bug bot your agents can still forget right you can still or it may not
+
+00:45:58.810 --> 00:46:06.810
+always consistently apply them so i like to layer them but i don't i don't like to rely on them as
+
+00:46:06.810 --> 00:46:12.510
+the only source of enforcement because it's very very soft right and if you if you only have rules
+
+00:46:12.510 --> 00:46:18.130
+and bug bot and skills and a style guide for your code you will it's only a matter of time before
+
+00:46:18.130 --> 00:46:24.110
+your code base looks like complete trash. Sorry to say that. But I definitely recommend, yeah,
+
+00:46:24.190 --> 00:46:29.730
+like, you know, investing in, you know, things that can be hard and forced, right? And this is
+
+00:46:29.730 --> 00:46:36.690
+why, you know, maybe the choice of tech stack that you use is also very important. Like, I think,
+
+00:46:36.750 --> 00:46:42.270
+for example, Rust is sort of making, you know, it's like getting super popular again, because
+
+00:46:42.270 --> 00:46:47.530
+the compiler is so strict, right? The compiler enforces so many different things, you know,
+
+00:46:47.530 --> 00:46:52.130
+there's a borrow checker that you have to appease and as long as you make sure your agents don't
+
+00:46:52.130 --> 00:46:58.410
+write unsafe code blocks uh you can more or less feel somewhat confident that if the code compiles
+
+00:46:58.410 --> 00:47:04.110
+it probably works and it's good uh but you see it gives you that level of trust and confidence
+
+00:47:04.110 --> 00:47:11.830
+that you as a human engineer no longer need to go and check it yourself you know you rely on
+
+00:47:11.830 --> 00:47:21.650
+um code and static analysis to actually make that uh a lot smoother um and i guess the worst part
+
+00:47:21.650 --> 00:47:28.270
+the worst place to be in is if you are stuck in code review land where you actually enforce all
+
+00:47:28.270 --> 00:47:34.790
+of the constraints the invariance in your code base by literally the human person saying you
+
+00:47:34.790 --> 00:47:39.410
+know reading the code and like okay you should not do this right every time you have to do that
+
+00:47:39.410 --> 00:47:44.710
+you should consider that as a code smell like a anti-pattern and you should say okay instead of
+
+00:47:44.710 --> 00:47:51.150
+me commenting on the PR how do I turn this into a hard rule right how do I turn this into a lint
+
+00:47:51.150 --> 00:47:57.130
+rule how do I turn this into a CI failure or how do I even categorically eliminate this problem
+
+00:47:57.130 --> 00:48:03.670
+entirely I can talk about another migration I've done but I'll probably pause here
+
+00:48:03.670 --> 00:48:08.870
+sure yeah I feel like that's that's where I am to be honest is is what you're describing right
+
+00:48:08.870 --> 00:48:13.290
+now, which is that like, I don't have all of these rules. So I have some things to go do after this
+
+00:48:13.290 --> 00:48:19.130
+session. In terms of being able to scale my agents, I'm definitely on like the, you know, maybe a
+
+00:48:19.130 --> 00:48:23.790
+couple of parallel ones locally stage, like two to three locally. And I'm sure most people here are
+
+00:48:23.790 --> 00:48:28.610
+on the same. So yeah, I know we only have a couple minutes left. Lauren, was there anything else that
+
+00:48:28.610 --> 00:48:32.990
+you wanted to highlight? Obviously, there's lots of questions, so I can grab more, but I want to
+
+00:48:32.990 --> 00:48:35.530
+give you a few minutes if there's anything else you want to talk about. Well, I think I've been
+
+00:48:35.530 --> 00:48:41.650
+yapping for quite a lot so maybe let's just do questions okay cool uh one question that had a
+
+00:48:41.650 --> 00:48:47.650
+couple of uh came up a couple times was just around like token usage so the question is like
+
+00:48:47.650 --> 00:48:54.110
+is is what you're describing a realistic thing for people who are on you know uh a normal set
+
+00:48:54.110 --> 00:49:00.470
+of token usage they don't have you know basically unlimited tokens uh to work with well i think
+
+00:49:00.470 --> 00:49:04.770
+that's a really good point i mean like obviously you know i work at an ai lab where we have
+
+00:49:04.770 --> 00:49:11.890
+unlimited tokens so uh i definitely cannot say that you know this is something everyone
+
+00:49:11.890 --> 00:49:16.990
+should do in the exact same way that i did it i think it's possible to get to this point without
+
+00:49:16.990 --> 00:49:22.930
+you know breaking the bank but you know if you're like an engineering leader or you know you're you
+
+00:49:22.930 --> 00:49:31.310
+have a startup that you lead um i think to me it's a question of roi um and it's like uh yes
+
+00:49:31.310 --> 00:49:37.710
+you spend a lot of money on tokens in the upfront stage you know like refactoring your code base is
+
+00:49:37.710 --> 00:49:42.170
+going to take a lot of tokens uh adding all these things uh is going to take a bunch of tokens
+
+00:49:42.170 --> 00:49:49.710
+but if we're heading to a world where agents are writing all the code and you know you want to be
+
+00:49:49.710 --> 00:49:53.810
+very lean right you don't want to have to hire you don't want to be you don't want to become like
+
+00:49:53.810 --> 00:49:58.930
+meta right like i mean like in terms of you don't want to become a 10 000 person engineering org
+
+00:49:58.930 --> 00:50:04.570
+because, I mean, that's a cool problem to have, but also, you know, you have so much overhead.
+
+00:50:04.990 --> 00:50:11.510
+There's, like, planning, you know, like, it's, it's, uh, personally, I, I wouldn't, uh, it's not
+
+00:50:11.510 --> 00:50:16.710
+super fun, but, um, I think you want to stay very nimble, right, and you want to, you want to be,
+
+00:50:16.850 --> 00:50:22.130
+like, agents are all about allowing you to do things that you couldn't do before. That's really,
+
+00:50:22.250 --> 00:50:27.150
+to me, like, the value of agents, you know, it's not just storing tokens on every single little
+
+00:50:27.150 --> 00:50:33.890
+thing but um to me like the thing i couldn't do before is like enforce this level of constraints
+
+00:50:33.890 --> 00:50:40.470
+in a code base by myself right like i'm just a single person you know uh it would have taken me
+
+00:50:40.470 --> 00:50:48.990
+years to build this framework uh and do all the refactoring and test everything myself and verify
+
+00:50:48.990 --> 00:50:54.410
+you know like run imagine if there it was just me right now in in pre-agent era just like running
+
+00:50:54.410 --> 00:51:00.970
+you know it would take me so long right and my salary is pretty high right like so you know
+
+00:51:00.970 --> 00:51:06.470
+the the question i think an engineering leader might have is just then you know like what is
+
+00:51:06.470 --> 00:51:12.670
+there's a trade-off of do you hire someone to do this or do you spend the tokens to set up a code
+
+00:51:12.670 --> 00:51:20.150
+base so that even the the most naive right the dumbest agents can do a good job and when you
+
+00:51:20.150 --> 00:51:25.930
+actually get to this point like even agents that are not you know fable size do an excellent job
+
+00:51:25.930 --> 00:51:32.050
+of writing code and this pays a lot of dividends as well for me and personally where i've empowered
+
+00:51:32.050 --> 00:51:38.890
+not just myself but again like pms designers engineers who are not familiar with grokbot
+
+00:51:38.890 --> 00:51:45.950
+to just contribute in a way that is sustainable so i think yeah it's definitely like a trade-off
+
+00:51:45.950 --> 00:51:52.110
+for sure you know like nothing is like free for sure uh and tokens are pretty expensive uh but oh
+
+00:51:52.110 --> 00:51:58.430
+actually uh i i don't know how many of you have seen this but we actually announced grok 4.6 today
+
+00:51:58.430 --> 00:52:05.810
+so very exciting finally out um so yeah grok 4.6 would be like a great it was very very smart uh
+
+00:52:05.810 --> 00:52:12.470
+it's really good on the on the benchmarks uh and it's the same the tokens uh well uh hopefully i'm
+
+00:52:12.470 --> 00:52:18.930
+not saying this incorrectly, but I believe the cost per token is the same as 4.5. So you're
+
+00:52:18.930 --> 00:52:26.690
+actually getting more intelligence for the same cost. I think this is an area that Cursor and
+
+00:52:26.690 --> 00:52:33.550
+SpaceX AI try to really optimize for, like that Pareto frontier of, you know, cost versus
+
+00:52:33.550 --> 00:52:38.950
+intelligence. You know, we don't necessarily want to build the biggest model ever because that is
+
+00:52:38.950 --> 00:52:43.790
+extremely expensive to run it's really about like how do you find that sweet spot right you don't
+
+00:52:43.790 --> 00:52:48.810
+you don't need a giant model but it's just super smart right and it's not very expensive for inference
+
+00:52:48.810 --> 00:52:58.270
+but yeah I think to kind of round it up I think it's like a it's it's there's a if you do your
+
+00:52:58.270 --> 00:53:04.370
+own analysis I feel like it's pretty positive it'll be pretty positive that the ROI you get
+
+00:53:04.370 --> 00:53:10.370
+from investing in stuff like this uh just empowers not just yourself but your whole team
+
+00:53:10.370 --> 00:53:15.830
+to be so much more productive right like imagine if you have an army of engineers like me who are
+
+00:53:15.830 --> 00:53:23.410
+shipping so much improvements and and bug fixes uh you know every day right like that is pretty
+
+00:53:23.410 --> 00:53:29.610
+exciting cool uh one last question before we wrap up this one is for the people in product on the
+
+00:53:29.610 --> 00:53:35.010
+on the call so let's say we do have an army of engineers who are shipping like lauren i'm just
+
+00:53:35.010 --> 00:53:39.690
+curious like how is the product team or other functions of your company keeping up given that
+
+00:53:39.690 --> 00:53:45.410
+like if you're shipping so quickly have are they using ai more to do their jobs like as much as
+
+00:53:45.410 --> 00:53:48.950
+you can speak to that and obviously you don't have like you're not in that role but just curious about
+
+00:53:48.950 --> 00:53:56.150
+how that works um i think this is where grokbot has been actually exceedingly powerful uh where
+
+00:53:56.150 --> 00:54:02.250
+so before grogbot like you know uh obviously cursor only had cursor like we only had agents
+
+00:54:02.250 --> 00:54:08.890
+window we had a cli we had an ide and these are really like power user tools right they're
+
+00:54:08.890 --> 00:54:14.830
+designed for developers so it's very very developer centric you can do knowledge work in them but it
+
+00:54:14.830 --> 00:54:21.830
+like the ui is not really optimized for that so we actually didn't really have uh well i think like
+
+00:54:21.830 --> 00:54:27.430
+a lot of people in, like, you know, GTM product, like, they might have used Cursor, uh, to do their
+
+00:54:27.430 --> 00:54:33.470
+work, but it definitely wasn't, like, a delightful experience for them. Um, I think now with GrokBot,
+
+00:54:34.030 --> 00:54:40.550
+uh, it's become, GrokBot is basically, like, their Cursor moment for people who are not in tech,
+
+00:54:40.730 --> 00:54:45.810
+in my opinion. Like, it's, like, it's, like, a very, very accessible way to use agents
+
+00:54:45.810 --> 00:54:52.810
+in a very comfortable very familiar interface it looks like iMessage um and it's very fun too you
+
+00:54:52.810 --> 00:54:58.490
+know you can give your agent a fun name uh you can have you can kind of do orchestration with in a
+
+00:54:58.490 --> 00:55:02.890
+very like natural way where you can sort of you know each agent is like a person and now you got
+
+00:55:02.890 --> 00:55:07.290
+a team of agents like working on you have one one agent per account that you manage as an example
+
+00:55:07.290 --> 00:55:11.990
+or if you're a PM you have you know you can have an agent that summarizes all the work that Lauren
+
+00:55:11.990 --> 00:55:17.670
+did last night. And then now you know what I did, right? So I think our PMs are leveraging that a
+
+00:55:17.670 --> 00:55:23.230
+lot. And they're shipping code too. So, you know, oftentimes they will just say, oh, here's a bug.
+
+00:55:23.290 --> 00:55:27.810
+I fixed it. Can you look at it? And then I'll go review it. And actually, it's just perfect. I'm
+
+00:55:27.810 --> 00:55:33.830
+like, okay, stamp. So I think that shows that, you know, the Dune architecture is holding up,
+
+00:55:33.890 --> 00:55:40.770
+right? All the really strict constraints allow people who are not experts in engineering to
+
+00:55:40.770 --> 00:55:46.850
+contribute at a high level uh so i'm i feel like i'm already seeing that pay off a lot where uh
+
+00:55:46.850 --> 00:55:54.350
+you know designers and pms are just able to to to ship features directly um and that just makes
+
+00:55:54.350 --> 00:56:02.890
+the grokbot team super fast right where we can ship so quickly um and we have a lot planned so
+
+00:56:02.890 --> 00:56:08.610
+i'm very excited uh to you know uh to to ship more ship more stuff

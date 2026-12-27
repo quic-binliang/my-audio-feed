@@ -128,6 +128,7 @@
       <enclosure url="https://github.com/quic-binliang/my-audio-feed/releases/download/audio-2026-12-26/20261226-404k-XAmD1WL9zUc.mp3" length="14138498" type="audio/mpeg"/>
       <itunes:duration>00:16:41</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://quic-binliang.github.io/my-audio-feed/transcripts/20261226-404k-XAmD1WL9zUc.vtt" type="text/vtt" language="zh"/>
     </item>
     <item>
       <title>404K｜1224-高盛-大中华区科技：量子计算——模拟、传感与通信应用拓展；买入鸿海、信骅-261223</title>
@@ -138,6 +139,7 @@
       <enclosure url="https://github.com/quic-binliang/my-audio-feed/releases/download/audio-2026-12-26/20261226-404k-xtS9kBYuskA.mp3" length="15329786" type="audio/mpeg"/>
       <itunes:duration>00:18:12</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://quic-binliang.github.io/my-audio-feed/transcripts/20261226-404k-xtS9kBYuskA.vtt" type="text/vtt" language="zh"/>
     </item>
     <item>
       <title>老厉害｜「高盛」20261221：内需的战略意义</title>
@@ -170,6 +172,7 @@
       <enclosure url="https://github.com/quic-binliang/my-audio-feed/releases/download/audio-2026-12-26/20261226-x-poteto-2135464664024977557.mp3" length="2397023" type="audio/mpeg"/>
       <itunes:duration>00:01:49</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://quic-binliang.github.io/my-audio-feed/transcripts/20261226-x-poteto-2135464664024977557.vtt" type="text/vtt" language="en"/>
     </item>
     <item>
       <title>土豆姐｜1小时 AI Agent 课程访谈</title>
@@ -180,6 +183,7 @@
       <enclosure url="https://github.com/quic-binliang/my-audio-feed/releases/download/audio-2026-12-26/20261226-x-poteto-2132497692970598434.mp3" length="43271267" type="audio/mpeg"/>
       <itunes:duration>00:56:09</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://quic-binliang.github.io/my-audio-feed/transcripts/20261226-x-poteto-2132497692970598434.vtt" type="text/vtt" language="en"/>
     </item>
   </channel>
 </rss>
